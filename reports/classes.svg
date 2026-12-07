@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1518" viewBox="0 0 960 1518">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="38" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="#1b1d22">Сущности по классам</text>
+<text x="268" y="81" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ФАМИЛИЯ</text>
+<rect x="280" y="68" width="580.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="868.0" y="81" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">1697</text>
+<text x="268" y="107" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ИМЯ</text>
+<rect x="280" y="94" width="536.6" height="18" rx="4" fill="#2f7ed8"/>
+<text x="824.5939893930465" y="107" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">1570</text>
+<text x="268" y="133" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ОТЧЕСТВО</text>
+<rect x="280" y="120" width="507.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="795.8845020624632" y="133" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">1486</text>
+<text x="268" y="159" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ДАТА_РОЖДЕНИЯ</text>
+<rect x="280" y="146" width="205.8" height="18" rx="4" fill="#2f7ed8"/>
+<text x="493.7513258691809" y="159" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">602</text>
+<text x="268" y="185" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">МЕСТО_РОЖДЕНИЯ</text>
+<rect x="280" y="172" width="63.6" height="18" rx="4" fill="#2f7ed8"/>
+<text x="351.5710076605775" y="185" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">186</text>
+<text x="268" y="211" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">СНИЛС</text>
+<rect x="280" y="198" width="91.3" height="18" rx="4" fill="#2f7ed8"/>
+<text x="379.25515615792574" y="211" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">267</text>
+<text x="268" y="237" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ИНН_ФЛ</text>
+<rect x="280" y="224" width="54.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="342.00117855038303" y="237" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">158</text>
+<text x="268" y="263" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ГОРОД</text>
+<rect x="280" y="250" width="217.7" height="18" rx="4" fill="#2f7ed8"/>
+<text x="505.71361225692397" y="263" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">637</text>
+<text x="268" y="289" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">УЛИЦА</text>
+<rect x="280" y="276" width="217.4" height="18" rx="4" fill="#2f7ed8"/>
+<text x="505.37183264584564" y="289" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">636</text>
+<text x="268" y="315" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ДОМ_КВАРТИРА</text>
+<rect x="280" y="302" width="238.2" height="18" rx="4" fill="#2f7ed8"/>
+<text x="526.2203889216264" y="315" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">697</text>
+<text x="268" y="341" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ИНДЕКС</text>
+<rect x="280" y="328" width="91.3" height="18" rx="4" fill="#2f7ed8"/>
+<text x="379.25515615792574" y="341" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">267</text>
+<text x="268" y="367" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">СТРАНА</text>
+<rect x="280" y="354" width="78.6" height="18" rx="4" fill="#2f7ed8"/>
+<text x="366.6093105480259" y="367" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">230</text>
+<text x="268" y="393" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">МЕСТОПОЛОЖЕНИЕ</text>
+<rect x="280" y="380" width="49.2" height="18" rx="4" fill="#2f7ed8"/>
+<text x="337.2162639952858" y="393" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">144</text>
+<text x="268" y="419" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ЛОГИН</text>
+<rect x="280" y="406" width="79.3" height="18" rx="4" fill="#2f7ed8"/>
+<text x="367.2928697701827" y="419" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">232</text>
+<text x="268" y="445" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ПАРОЛЬ</text>
+<rect x="280" y="432" width="31.1" height="18" rx="4" fill="#2f7ed8"/>
+<text x="319.101944608132" y="445" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">91</text>
+<text x="268" y="471" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ТОКЕН</text>
+<rect x="280" y="458" width="48.5" height="18" rx="4" fill="#2f7ed8"/>
+<text x="336.53270477312907" y="471" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">142</text>
+<text x="268" y="497" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">СЧЕТ</text>
+<rect x="280" y="484" width="57.8" height="18" rx="4" fill="#2f7ed8"/>
+<text x="345.76075427224515" y="497" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">169</text>
+<text x="268" y="523" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">КАРТА_PAN</text>
+<rect x="280" y="510" width="101.5" height="18" rx="4" fill="#2f7ed8"/>
+<text x="389.50854449027696" y="523" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">297</text>
+<text x="268" y="549" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">КАРТА_CVV</text>
+<rect x="280" y="536" width="52.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="339.9505008839128" y="549" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">152</text>
+<text x="268" y="575" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">КАРТА_PIN</text>
+<rect x="280" y="562" width="32.5" height="18" rx="4" fill="#2f7ed8"/>
+<text x="320.4690630524455" y="575" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">95</text>
+<text x="268" y="601" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">КАРТА_СРОК</text>
+<rect x="280" y="588" width="25.6" height="18" rx="4" fill="#2f7ed8"/>
+<text x="313.633470830878" y="601" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">75</text>
+<text x="268" y="627" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">БИК</text>
+<rect x="280" y="614" width="67.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="354.98880377136123" y="627" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">196</text>
+<text x="268" y="653" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">БАНК</text>
+<rect x="280" y="640" width="67.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="354.98880377136123" y="653" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">196</text>
+<text x="268" y="679" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">РАСЧЕТНЫЙ_СЧЕТ</text>
+<rect x="280" y="666" width="74.2" height="18" rx="4" fill="#2f7ed8"/>
+<text x="362.1661756040071" y="679" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">217</text>
+<text x="268" y="705" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">КОРР_СЧЕТ</text>
+<rect x="280" y="692" width="46.5" height="18" rx="4" fill="#2f7ed8"/>
+<text x="334.4820271066588" y="705" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">136</text>
+<text x="268" y="731" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">IBAN</text>
+<rect x="280" y="718" width="29.4" height="18" rx="4" fill="#2f7ed8"/>
+<text x="317.39304655274015" y="731" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">86</text>
+<text x="268" y="757" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">SWIFT</text>
+<rect x="280" y="744" width="29.4" height="18" rx="4" fill="#2f7ed8"/>
+<text x="317.39304655274015" y="757" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">86</text>
+<text x="268" y="783" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ЭСП</text>
+<rect x="280" y="770" width="24.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="312.94991160872127" y="783" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">73</text>
+<text x="268" y="809" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ПАСПОРТ_СЕРИЯ</text>
+<rect x="280" y="796" width="196.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="484.8650559811432" y="809" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">576</text>
+<text x="268" y="835" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ПАСПОРТ_НОМЕР</text>
+<rect x="280" y="822" width="196.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="484.8650559811432" y="835" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">576</text>
+<text x="268" y="861" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ПАСПОРТ_КЕМ_ВЫДАН</text>
+<rect x="280" y="848" width="61.5" height="18" rx="4" fill="#2f7ed8"/>
+<text x="349.52032999410727" y="861" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">180</text>
+<text x="268" y="887" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ</text>
+<rect x="280" y="874" width="53.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="340.9758397171479" y="887" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">155</text>
+<text x="268" y="913" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ВУ_СЕРИЯ</text>
+<rect x="280" y="900" width="21.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="309.8738951090159" y="913" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">64</text>
+<text x="268" y="939" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ВУ_НОМЕР</text>
+<rect x="280" y="926" width="21.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="309.8738951090159" y="939" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">64</text>
+<text x="268" y="965" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">VIN</text>
+<rect x="280" y="952" width="24.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="312.94991160872127" y="965" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">73</text>
+<text x="268" y="991" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ПТС</text>
+<rect x="280" y="978" width="24.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="312.94991160872127" y="991" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">73</text>
+<text x="268" y="1017" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ГОСНОМЕР</text>
+<rect x="280" y="1004" width="24.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="312.94991160872127" y="1017" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">73</text>
+<text x="268" y="1043" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ОСАГО</text>
+<rect x="280" y="1030" width="24.9" height="18" rx="4" fill="#2f7ed8"/>
+<text x="312.94991160872127" y="1043" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">73</text>
+<text x="268" y="1069" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ОРГАНИЗАЦИЯ</text>
+<rect x="280" y="1056" width="256.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="543.9929286977018" y="1069" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">749</text>
+<text x="268" y="1095" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ОТРАСЛЬ</text>
+<rect x="280" y="1082" width="40.7" height="18" rx="4" fill="#2f7ed8"/>
+<text x="328.67177371832645" y="1095" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">119</text>
+<text x="268" y="1121" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ИНН_ЮЛ</text>
+<rect x="280" y="1108" width="71.4" height="18" rx="4" fill="#2f7ed8"/>
+<text x="359.43193871538006" y="1121" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">209</text>
+<text x="268" y="1147" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ОГРН</text>
+<rect x="280" y="1134" width="71.1" height="18" rx="4" fill="#2f7ed8"/>
+<text x="359.09015910430173" y="1147" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">208</text>
+<text x="268" y="1173" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ДОЛЖНОСТЬ</text>
+<rect x="280" y="1160" width="122.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="410.01532115497935" y="1173" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">357</text>
+<text x="268" y="1199" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ЗАРПЛАТА</text>
+<rect x="280" y="1186" width="26.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="313.9752504419564" y="1199" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">76</text>
+<text x="268" y="1225" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">EMAIL</text>
+<rect x="280" y="1212" width="198.2" height="18" rx="4" fill="#2f7ed8"/>
+<text x="486.2321744254567" y="1225" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">580</text>
+<text x="268" y="1251" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ТЕЛЕФОН</text>
+<rect x="280" y="1238" width="310.3" height="18" rx="4" fill="#2f7ed8"/>
+<text x="598.3358868591632" y="1251" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">908</text>
+<text x="268" y="1277" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">IP</text>
+<rect x="280" y="1264" width="85.1" height="18" rx="4" fill="#2f7ed8"/>
+<text x="373.103123158515" y="1277" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">249</text>
+<text x="268" y="1303" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">MAC</text>
+<rect x="280" y="1290" width="45.8" height="18" rx="4" fill="#2f7ed8"/>
+<text x="333.7984678845021" y="1303" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">134</text>
+<text x="268" y="1329" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">URL</text>
+<rect x="280" y="1316" width="46.5" height="18" rx="4" fill="#2f7ed8"/>
+<text x="334.4820271066588" y="1329" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">136</text>
+<text x="268" y="1355" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">COOKIE</text>
+<rect x="280" y="1342" width="46.5" height="18" rx="4" fill="#2f7ed8"/>
+<text x="334.4820271066588" y="1355" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">136</text>
+<text x="268" y="1381" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ГЕОЛОКАЦИЯ</text>
+<rect x="280" y="1368" width="28.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="316.0259281084266" y="1381" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">82</text>
+<text x="268" y="1407" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">ЗДОРОВЬЕ</text>
+<rect x="280" y="1394" width="16.1" height="18" rx="4" fill="#2f7ed8"/>
+<text x="304.06364172068356" y="1407" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">47</text>
+<text x="268" y="1433" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">НАЦИОНАЛЬНОСТЬ</text>
+<rect x="280" y="1420" width="12.3" height="18" rx="4" fill="#2f7ed8"/>
+<text x="300.30406599882144" y="1433" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">36</text>
+<text x="268" y="1459" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">СУДИМОСТЬ</text>
+<rect x="280" y="1446" width="15.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="303.0383028874484" y="1459" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">44</text>
+<text x="268" y="1485" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">БИОМЕТРИЯ</text>
+<rect x="280" y="1472" width="13.3" height="18" rx="4" fill="#2f7ed8"/>
+<text x="301.3294048320566" y="1485" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">39</text>
+</svg>

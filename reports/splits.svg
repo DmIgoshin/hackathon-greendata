@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="38" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="#1b1d22">Записи по сплитам</text>
+<text x="268" y="81" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">текст train</text>
+<rect x="280" y="68" width="580.0" height="18" rx="4" fill="#2f7ed8"/>
+<text x="868.0" y="81" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">1800</text>
+<text x="268" y="107" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">текст val</text>
+<rect x="280" y="94" width="193.3" height="18" rx="4" fill="#2f7ed8"/>
+<text x="481.33333333333337" y="107" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">600</text>
+<text x="268" y="133" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">текст test</text>
+<rect x="280" y="120" width="193.3" height="18" rx="4" fill="#2f7ed8"/>
+<text x="481.33333333333337" y="133" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">600</text>
+<text x="268" y="159" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">изображение train</text>
+<rect x="280" y="146" width="96.7" height="18" rx="4" fill="#2f7ed8"/>
+<text x="384.6666666666667" y="159" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">300</text>
+<text x="268" y="185" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">изображение val</text>
+<rect x="280" y="172" width="32.2" height="18" rx="4" fill="#2f7ed8"/>
+<text x="320.22222222222223" y="185" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">100</text>
+<text x="268" y="211" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#4d5360">изображение test</text>
+<rect x="280" y="198" width="32.2" height="18" rx="4" fill="#2f7ed8"/>
+<text x="320.22222222222223" y="211" font-family="Arial, sans-serif" font-size="13" fill="#1b1d22">100</text>
+</svg>
