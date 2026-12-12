@@ -47,7 +47,7 @@ txt_chat_000045,,text,chat,,,texts/txt_chat_000045.txt,,,4,"ИМЯ,МЕСТОП�
 txt_chat_000046,,text,chat,,,texts/txt_chat_000046.txt,,,5,"ИМЯ,УЛИЦА,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,train
 txt_chat_000047,,text,chat,,,texts/txt_chat_000047.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,val
 txt_chat_000048,,text,chat,,,texts/txt_chat_000048.txt,,,5,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,УЛИЦА,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,train
-txt_chat_000049,,text,chat,,,texts/txt_chat_000049.txt,,,3,"ГОРОД,ДОМ_КВАРТИРА,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,train
+txt_chat_000049,,text,chat,,,texts/txt_chat_000049.txt,,,5,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,train
 txt_chat_000050,,text,chat,,,texts/txt_chat_000050.txt,,,6,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,train
 txt_chat_000051,,text,chat,,,texts/txt_chat_000051.txt,,,1,УЛИЦА,alrosait/pii-synthetic-ru,MIT,test
 txt_chat_000052,,text,chat,,,texts/txt_chat_000052.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,test
@@ -64,7 +64,7 @@ txt_chat_000062,,text,chat,,,texts/txt_chat_000062.txt,,,5,"ГОРОД,ДОМ_К
 txt_chat_000063,,text,chat,,,texts/txt_chat_000063.txt,,,1,УЛИЦА,alrosait/pii-synthetic-ru,MIT,val
 txt_chat_000064,,text,chat,,,texts/txt_chat_000064.txt,,,2,"ИМЯ,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,test
 txt_chat_000065,,text,chat,,,texts/txt_chat_000065.txt,,,1,УЛИЦА,alrosait/pii-synthetic-ru,MIT,test
-txt_chat_000066,,text,chat,,,texts/txt_chat_000066.txt,,,1,ФАМИЛИЯ,alrosait/pii-synthetic-ru,MIT,train
+txt_chat_000066,,text,chat,,,texts/txt_chat_000066.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,train
 txt_chat_000067,,text,chat,,,texts/txt_chat_000067.txt,,,1,УЛИЦА,alrosait/pii-synthetic-ru,MIT,val
 txt_chat_000068,,text,chat,,,texts/txt_chat_000068.txt,,,5,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,УЛИЦА,ФАМИЛИЯ",alrosait/pii-synthetic-ru,MIT,test
 txt_chat_000069,,text,chat,,,texts/txt_chat_000069.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_PAN,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",own generator,CC0-1.0,train
@@ -742,11 +742,11 @@ txt_chat_000740,,text,chat,,,texts/txt_chat_000740.txt,,,0,,own generator,CC0-1.
 txt_chat_000741,,text,chat,,,texts/txt_chat_000741.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000742,,text,chat,,,texts/txt_chat_000742.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000743,,text,chat,,,texts/txt_chat_000743.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000744,,text,chat,,,texts/txt_chat_000744.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000745,,text,chat,,,texts/txt_chat_000745.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000746,,text,chat,,,texts/txt_chat_000746.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000747,,text,chat,,,texts/txt_chat_000747.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000748,,text,chat,,,texts/txt_chat_000748.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_000744,,text,chat,,,texts/txt_chat_000744.txt,,,0,,own generator,CC0-1.0,test
+txt_chat_000745,,text,chat,,,texts/txt_chat_000745.txt,,,0,,own generator,CC0-1.0,test
+txt_chat_000746,,text,chat,,,texts/txt_chat_000746.txt,,,0,,own generator,CC0-1.0,test
+txt_chat_000747,,text,chat,,,texts/txt_chat_000747.txt,,,0,,own generator,CC0-1.0,test
+txt_chat_000748,,text,chat,,,texts/txt_chat_000748.txt,,,0,,own generator,CC0-1.0,test
 txt_chat_000749,,text,chat,,,texts/txt_chat_000749.txt,,,0,,own generator,CC0-1.0,val
 txt_chat_000750,,text,chat,,,texts/txt_chat_000750.txt,,,0,,own generator,CC0-1.0,val
 txt_chat_000751,,text,chat,,,texts/txt_chat_000751.txt,,,0,,own generator,CC0-1.0,val
@@ -832,16 +832,16 @@ txt_chat_000830,,text,chat,,,texts/txt_chat_000830.txt,,,0,,own generator,CC0-1.
 txt_chat_000831,,text,chat,,,texts/txt_chat_000831.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000832,,text,chat,,,texts/txt_chat_000832.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000833,,text,chat,,,texts/txt_chat_000833.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000834,,text,chat,,,texts/txt_chat_000834.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000835,,text,chat,,,texts/txt_chat_000835.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000836,,text,chat,,,texts/txt_chat_000836.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000837,,text,chat,,,texts/txt_chat_000837.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000838,,text,chat,,,texts/txt_chat_000838.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000839,,text,chat,,,texts/txt_chat_000839.txt,,,0,,own generator,CC0-1.0,test
-txt_chat_000840,,text,chat,,,texts/txt_chat_000840.txt,,,0,,own generator,CC0-1.0,test
-txt_chat_000841,,text,chat,,,texts/txt_chat_000841.txt,,,0,,own generator,CC0-1.0,test
-txt_chat_000842,,text,chat,,,texts/txt_chat_000842.txt,,,0,,own generator,CC0-1.0,test
-txt_chat_000843,,text,chat,,,texts/txt_chat_000843.txt,,,0,,own generator,CC0-1.0,test
+txt_chat_000834,,text,chat,,,texts/txt_chat_000834.txt,,,0,,own generator,CC0-1.0,val
+txt_chat_000835,,text,chat,,,texts/txt_chat_000835.txt,,,0,,own generator,CC0-1.0,val
+txt_chat_000836,,text,chat,,,texts/txt_chat_000836.txt,,,0,,own generator,CC0-1.0,val
+txt_chat_000837,,text,chat,,,texts/txt_chat_000837.txt,,,0,,own generator,CC0-1.0,val
+txt_chat_000838,,text,chat,,,texts/txt_chat_000838.txt,,,0,,own generator,CC0-1.0,val
+txt_chat_000839,,text,chat,,,texts/txt_chat_000839.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_000840,,text,chat,,,texts/txt_chat_000840.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_000841,,text,chat,,,texts/txt_chat_000841.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_000842,,text,chat,,,texts/txt_chat_000842.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_000843,,text,chat,,,texts/txt_chat_000843.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000844,,text,chat,,,texts/txt_chat_000844.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000845,,text,chat,,,texts/txt_chat_000845.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000846,,text,chat,,,texts/txt_chat_000846.txt,,,0,,own generator,CC0-1.0,train
@@ -877,11 +877,11 @@ txt_chat_000875,,text,chat,,,texts/txt_chat_000875.txt,,,0,,own generator,CC0-1.
 txt_chat_000876,,text,chat,,,texts/txt_chat_000876.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000877,,text,chat,,,texts/txt_chat_000877.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000878,,text,chat,,,texts/txt_chat_000878.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_000879,,text,chat,,,texts/txt_chat_000879.txt,,,0,,own generator,CC0-1.0,test
-txt_chat_000880,,text,chat,,,texts/txt_chat_000880.txt,,,0,,own generator,CC0-1.0,test
-txt_chat_000881,,text,chat,,,texts/txt_chat_000881.txt,,,0,,own generator,CC0-1.0,test
-txt_chat_000882,,text,chat,,,texts/txt_chat_000882.txt,,,0,,own generator,CC0-1.0,test
-txt_chat_000883,,text,chat,,,texts/txt_chat_000883.txt,,,0,,own generator,CC0-1.0,test
+txt_chat_000879,,text,chat,,,texts/txt_chat_000879.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_000880,,text,chat,,,texts/txt_chat_000880.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_000881,,text,chat,,,texts/txt_chat_000881.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_000882,,text,chat,,,texts/txt_chat_000882.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_000883,,text,chat,,,texts/txt_chat_000883.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_000884,,text,chat,,,texts/txt_chat_000884.txt,,,0,,own generator,CC0-1.0,val
 txt_chat_000885,,text,chat,,,texts/txt_chat_000885.txt,,,0,,own generator,CC0-1.0,val
 txt_chat_000886,,text,chat,,,texts/txt_chat_000886.txt,,,0,,own generator,CC0-1.0,val
@@ -1022,11 +1022,11 @@ txt_chat_001020,,text,chat,,,texts/txt_chat_001020.txt,,,0,,own generator,CC0-1.
 txt_chat_001021,,text,chat,,,texts/txt_chat_001021.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_001022,,text,chat,,,texts/txt_chat_001022.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_001023,,text,chat,,,texts/txt_chat_001023.txt,,,0,,own generator,CC0-1.0,train
-txt_chat_001024,,text,chat,,,texts/txt_chat_001024.txt,,,0,,own generator,CC0-1.0,val
-txt_chat_001025,,text,chat,,,texts/txt_chat_001025.txt,,,0,,own generator,CC0-1.0,val
-txt_chat_001026,,text,chat,,,texts/txt_chat_001026.txt,,,0,,own generator,CC0-1.0,val
-txt_chat_001027,,text,chat,,,texts/txt_chat_001027.txt,,,0,,own generator,CC0-1.0,val
-txt_chat_001028,,text,chat,,,texts/txt_chat_001028.txt,,,0,,own generator,CC0-1.0,val
+txt_chat_001024,,text,chat,,,texts/txt_chat_001024.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_001025,,text,chat,,,texts/txt_chat_001025.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_001026,,text,chat,,,texts/txt_chat_001026.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_001027,,text,chat,,,texts/txt_chat_001027.txt,,,0,,own generator,CC0-1.0,train
+txt_chat_001028,,text,chat,,,texts/txt_chat_001028.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_001029,,text,chat,,,texts/txt_chat_001029.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_001030,,text,chat,,,texts/txt_chat_001030.txt,,,0,,own generator,CC0-1.0,train
 txt_chat_001031,,text,chat,,,texts/txt_chat_001031.txt,,,0,,own generator,CC0-1.0,train
@@ -1057,11 +1057,11 @@ txt_chat_001055,,text,chat,,,texts/txt_chat_001055.txt,,,5,"БИОМЕТРИЯ,�
 txt_chat_001056,,text,chat,,,texts/txt_chat_001056.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,val
 txt_chat_001057,,text,chat,,,texts/txt_chat_001057.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,val
 txt_chat_001058,,text,chat,,,texts/txt_chat_001058.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,val
-txt_chat_001059,,text,chat,,,texts/txt_chat_001059.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,train
-txt_chat_001060,,text,chat,,,texts/txt_chat_001060.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,train
-txt_chat_001061,,text,chat,,,texts/txt_chat_001061.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,train
-txt_chat_001062,,text,chat,,,texts/txt_chat_001062.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,train
-txt_chat_001063,,text,chat,,,texts/txt_chat_001063.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,train
+txt_chat_001059,,text,chat,,,texts/txt_chat_001059.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,test
+txt_chat_001060,,text,chat,,,texts/txt_chat_001060.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,test
+txt_chat_001061,,text,chat,,,texts/txt_chat_001061.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,test
+txt_chat_001062,,text,chat,,,texts/txt_chat_001062.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,test
+txt_chat_001063,,text,chat,,,texts/txt_chat_001063.txt,,,5,"БИОМЕТРИЯ,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",own generator,CC0-1.0,test
 txt_chat_001064,,text,chat,,,texts/txt_chat_001064.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,СУДИМОСТЬ,ФАМИЛИЯ",own generator,CC0-1.0,train
 txt_chat_001065,,text,chat,,,texts/txt_chat_001065.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,СУДИМОСТЬ,ФАМИЛИЯ",own generator,CC0-1.0,train
 txt_chat_001066,,text,chat,,,texts/txt_chat_001066.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,СУДИМОСТЬ,ФАМИЛИЯ",own generator,CC0-1.0,train
@@ -1097,11 +1097,11 @@ txt_chat_001095,,text,chat,,,texts/txt_chat_001095.txt,,,5,"ДАТА_РОЖДЕ�
 txt_chat_001096,,text,chat,,,texts/txt_chat_001096.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,train
 txt_chat_001097,,text,chat,,,texts/txt_chat_001097.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,train
 txt_chat_001098,,text,chat,,,texts/txt_chat_001098.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,train
-txt_chat_001099,,text,chat,,,texts/txt_chat_001099.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,test
-txt_chat_001100,,text,chat,,,texts/txt_chat_001100.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,test
-txt_chat_001101,,text,chat,,,texts/txt_chat_001101.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,test
-txt_chat_001102,,text,chat,,,texts/txt_chat_001102.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,test
-txt_chat_001103,,text,chat,,,texts/txt_chat_001103.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,test
+txt_chat_001099,,text,chat,,,texts/txt_chat_001099.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,train
+txt_chat_001100,,text,chat,,,texts/txt_chat_001100.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,train
+txt_chat_001101,,text,chat,,,texts/txt_chat_001101.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,train
+txt_chat_001102,,text,chat,,,texts/txt_chat_001102.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,train
+txt_chat_001103,,text,chat,,,texts/txt_chat_001103.txt,,,5,"ДАТА_РОЖДЕНИЯ,ЗДОРОВЬЕ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",own generator,CC0-1.0,train
 txt_chat_001104,,text,chat,,,texts/txt_chat_001104.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,train
 txt_chat_001105,,text,chat,,,texts/txt_chat_001105.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,train
 txt_chat_001106,,text,chat,,,texts/txt_chat_001106.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,train
@@ -1117,11 +1117,11 @@ txt_chat_001115,,text,chat,,,texts/txt_chat_001115.txt,,,6,"ИМЯ,НАЦИОН�
 txt_chat_001116,,text,chat,,,texts/txt_chat_001116.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,val
 txt_chat_001117,,text,chat,,,texts/txt_chat_001117.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,val
 txt_chat_001118,,text,chat,,,texts/txt_chat_001118.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,val
-txt_chat_001119,,text,chat,,,texts/txt_chat_001119.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,train
-txt_chat_001120,,text,chat,,,texts/txt_chat_001120.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,train
-txt_chat_001121,,text,chat,,,texts/txt_chat_001121.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,train
-txt_chat_001122,,text,chat,,,texts/txt_chat_001122.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,train
-txt_chat_001123,,text,chat,,,texts/txt_chat_001123.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,train
+txt_chat_001119,,text,chat,,,texts/txt_chat_001119.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,test
+txt_chat_001120,,text,chat,,,texts/txt_chat_001120.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,test
+txt_chat_001121,,text,chat,,,texts/txt_chat_001121.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,test
+txt_chat_001122,,text,chat,,,texts/txt_chat_001122.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,test
+txt_chat_001123,,text,chat,,,texts/txt_chat_001123.txt,,,6,"ИМЯ,НАЦИОНАЛЬНОСТЬ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",own generator,CC0-1.0,test
 txt_chat_001124,,text,chat,,,texts/txt_chat_001124.txt,,,24,"EMAIL,ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",own generator,CC0-1.0,test
 txt_chat_001125,,text,chat,,,texts/txt_chat_001125.txt,,,30,"EMAIL,ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",own generator,CC0-1.0,test
 txt_chat_001126,,text,chat,,,texts/txt_chat_001126.txt,,,29,"EMAIL,ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",own generator,CC0-1.0,test
@@ -1130,76 +1130,76 @@ txt_chat_001128,,text,chat,,,texts/txt_chat_001128.txt,,,27,"COOKIE,EMAIL,IP,URL
 txt_chat_001129,,text,chat,,,texts/txt_chat_001129.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001130,,text,chat,,,texts/txt_chat_001130.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001131,,text,chat,,,texts/txt_chat_001131.txt,,,4,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001132,,text,chat,,,texts/txt_chat_001132.txt,,,9,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,ПАСПОРТ_КЕМ_ВЫДАН,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001132,,text,chat,,,texts/txt_chat_001132.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001133,,text,chat,,,texts/txt_chat_001133.txt,,,7,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001134,,text,chat,,,texts/txt_chat_001134.txt,,,5,"ДОМ_КВАРТИРА,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001134,,text,chat,,,texts/txt_chat_001134.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001135,,text,chat,,,texts/txt_chat_001135.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001136,,text,chat,,,texts/txt_chat_001136.txt,,,2,"МЕСТОПОЛОЖЕНИЕ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001137,,text,chat,,,texts/txt_chat_001137.txt,,,4,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001138,,text,chat,,,texts/txt_chat_001138.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001138,,text,chat,,,texts/txt_chat_001138.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001139,,text,chat,,,texts/txt_chat_001139.txt,,,5,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001140,,text,chat,,,texts/txt_chat_001140.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001141,,text,chat,,,texts/txt_chat_001141.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,ПАСПОРТ_КЕМ_ВЫДАН,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001142,,text,chat,,,texts/txt_chat_001142.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001141,,text,chat,,,texts/txt_chat_001141.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001142,,text,chat,,,texts/txt_chat_001142.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001143,,text,chat,,,texts/txt_chat_001143.txt,,,7,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001144,,text,chat,,,texts/txt_chat_001144.txt,,,4,"ДАТА_РОЖДЕНИЯ,МЕСТО_РОЖДЕНИЯ,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001144,,text,chat,,,texts/txt_chat_001144.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001145,,text,chat,,,texts/txt_chat_001145.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001146,,text,chat,,,texts/txt_chat_001146.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001147,,text,chat,,,texts/txt_chat_001147.txt,,,4,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001148,,text,chat,,,texts/txt_chat_001148.txt,,,8,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001149,,text,chat,,,texts/txt_chat_001149.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001150,,text,chat,,,texts/txt_chat_001150.txt,,,10,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001149,,text,chat,,,texts/txt_chat_001149.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001150,,text,chat,,,texts/txt_chat_001150.txt,,,9,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001151,,text,chat,,,texts/txt_chat_001151.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001152,,text,chat,,,texts/txt_chat_001152.txt,,,5,"ИМЯ,ИНН_ФЛ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001153,,text,chat,,,texts/txt_chat_001153.txt,,,16,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001154,,text,chat,,,texts/txt_chat_001154.txt,,,2,"ДАТА_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001153,,text,chat,,,texts/txt_chat_001153.txt,,,14,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001154,,text,chat,,,texts/txt_chat_001154.txt,,,4,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001155,,text,chat,,,texts/txt_chat_001155.txt,,,4,"ИМЯ,ИНН_ФЛ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001156,,text,chat,,,texts/txt_chat_001156.txt,,,6,"ГОРОД,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001157,,text,chat,,,texts/txt_chat_001157.txt,,,6,"ГОРОД,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001158,,text,chat,,,texts/txt_chat_001158.txt,,,6,"ГОРОД,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001159,,text,chat,,,texts/txt_chat_001159.txt,,,15,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_PAN,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001159,,text,chat,,,texts/txt_chat_001159.txt,,,13,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_PAN,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001160,,text,chat,,,texts/txt_chat_001160.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,ИНН_ФЛ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001161,,text,chat,,,texts/txt_chat_001161.txt,,,5,"ИМЯ,КАРТА_PIN,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001162,,text,chat,,,texts/txt_chat_001162.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001163,,text,chat,,,texts/txt_chat_001163.txt,,,3,"ИНДЕКС,КАРТА_PIN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001164,,text,chat,,,texts/txt_chat_001164.txt,,,7,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001165,,text,chat,,,texts/txt_chat_001165.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001162,,text,chat,,,texts/txt_chat_001162.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001163,,text,chat,,,texts/txt_chat_001163.txt,,,5,"ИМЯ,ИНДЕКС,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001164,,text,chat,,,texts/txt_chat_001164.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001165,,text,chat,,,texts/txt_chat_001165.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001166,,text,chat,,,texts/txt_chat_001166.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001167,,text,chat,,,texts/txt_chat_001167.txt,,,12,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001167,,text,chat,,,texts/txt_chat_001167.txt,,,11,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001168,,text,chat,,,texts/txt_chat_001168.txt,,,5,"ИМЯ,ИНН_ФЛ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001169,,text,chat,,,texts/txt_chat_001169.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001170,,text,chat,,,texts/txt_chat_001170.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001171,,text,chat,,,texts/txt_chat_001171.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001172,,text,chat,,,texts/txt_chat_001172.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001173,,text,chat,,,texts/txt_chat_001173.txt,,,8,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001173,,text,chat,,,texts/txt_chat_001173.txt,,,9,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001174,,text,chat,,,texts/txt_chat_001174.txt,,,4,"ИМЯ,ИНН_ФЛ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001175,,text,chat,,,texts/txt_chat_001175.txt,,,7,"ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001175,,text,chat,,,texts/txt_chat_001175.txt,,,9,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001176,,text,chat,,,texts/txt_chat_001176.txt,,,9,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001177,,text,chat,,,texts/txt_chat_001177.txt,,,5,"ДАТА_РОЖДЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001178,,text,chat,,,texts/txt_chat_001178.txt,,,3,"ДАТА_РОЖДЕНИЯ,МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001179,,text,chat,,,texts/txt_chat_001179.txt,,,4,"ДОМ_КВАРТИРА,КАРТА_PIN,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001180,,text,chat,,,texts/txt_chat_001180.txt,,,3,"ДАТА_РОЖДЕНИЯ,ИНН_ФЛ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001177,,text,chat,,,texts/txt_chat_001177.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001178,,text,chat,,,texts/txt_chat_001178.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001179,,text,chat,,,texts/txt_chat_001179.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_PIN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001180,,text,chat,,,texts/txt_chat_001180.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ИНН_ФЛ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001181,,text,chat,,,texts/txt_chat_001181.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001182,,text,chat,,,texts/txt_chat_001182.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001183,,text,chat,,,texts/txt_chat_001183.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001184,,text,chat,,,texts/txt_chat_001184.txt,,,4,"ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001185,,text,chat,,,texts/txt_chat_001185.txt,,,2,"СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001186,,text,chat,,,texts/txt_chat_001186.txt,,,5,"ДАТА_РОЖДЕНИЯ,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001184,,text,chat,,,texts/txt_chat_001184.txt,,,4,"ДОМ_КВАРТИРА,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001185,,text,chat,,,texts/txt_chat_001185.txt,,,4,"ИМЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001186,,text,chat,,,texts/txt_chat_001186.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001187,,text,chat,,,texts/txt_chat_001187.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001188,,text,chat,,,texts/txt_chat_001188.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001189,,text,chat,,,texts/txt_chat_001189.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,ИНН_ФЛ,МЕСТО_РОЖДЕНИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001189,,text,chat,,,texts/txt_chat_001189.txt,,,9,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,ИНН_ФЛ,МЕСТО_РОЖДЕНИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001190,,text,chat,,,texts/txt_chat_001190.txt,,,6,"ИМЯ,ИНН_ФЛ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001191,,text,chat,,,texts/txt_chat_001191.txt,,,6,"ИМЯ,ИНН_ФЛ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001192,,text,chat,,,texts/txt_chat_001192.txt,,,13,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001192,,text,chat,,,texts/txt_chat_001192.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001193,,text,chat,,,texts/txt_chat_001193.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001194,,text,chat,,,texts/txt_chat_001194.txt,,,3,"ДАТА_РОЖДЕНИЯ,МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001195,,text,chat,,,texts/txt_chat_001195.txt,,,4,"ИМЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001196,,text,chat,,,texts/txt_chat_001196.txt,,,7,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001197,,text,chat,,,texts/txt_chat_001197.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001198,,text,chat,,,texts/txt_chat_001198.txt,,,6,"ГОРОД,ДАТА_РОЖДЕНИЯ,МЕСТОПОЛОЖЕНИЕ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001198,,text,chat,,,texts/txt_chat_001198.txt,,,8,"ГОРОД,ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001199,,text,chat,,,texts/txt_chat_001199.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001200,,text,chat,,,texts/txt_chat_001200.txt,,,4,"ДАТА_РОЖДЕНИЯ,КАРТА_CVV,КАРТА_PIN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001201,,text,chat,,,texts/txt_chat_001201.txt,,,4,"ДАТА_РОЖДЕНИЯ,КАРТА_CVV,КАРТА_PIN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001200,,text,chat,,,texts/txt_chat_001200.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001201,,text,chat,,,texts/txt_chat_001201.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001202,,text,chat,,,texts/txt_chat_001202.txt,,,5,"ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001203,,text,chat,,,texts/txt_chat_001203.txt,,,4,"ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001204,,text,chat,,,texts/txt_chat_001204.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
@@ -1208,101 +1208,101 @@ txt_chat_001206,,text,chat,,,texts/txt_chat_001206.txt,,,3,"ИМЯ,ОТЧЕСТ�
 txt_chat_001207,,text,chat,,,texts/txt_chat_001207.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001208,,text,chat,,,texts/txt_chat_001208.txt,,,4,"ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001209,,text,chat,,,texts/txt_chat_001209.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001210,,text,chat,,,texts/txt_chat_001210.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,ИНН_ФЛ,МЕСТОПОЛОЖЕНИЕ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001210,,text,chat,,,texts/txt_chat_001210.txt,,,11,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001211,,text,chat,,,texts/txt_chat_001211.txt,,,5,"ДОМ_КВАРТИРА,ИНДЕКС,КАРТА_PIN,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001212,,text,chat,,,texts/txt_chat_001212.txt,,,6,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001213,,text,chat,,,texts/txt_chat_001213.txt,,,10,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001214,,text,chat,,,texts/txt_chat_001214.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001214,,text,chat,,,texts/txt_chat_001214.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001215,,text,chat,,,texts/txt_chat_001215.txt,,,7,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001216,,text,chat,,,texts/txt_chat_001216.txt,,,9,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001217,,text,chat,,,texts/txt_chat_001217.txt,,,7,"ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001217,,text,chat,,,texts/txt_chat_001217.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001218,,text,chat,,,texts/txt_chat_001218.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001219,,text,chat,,,texts/txt_chat_001219.txt,,,10,"ДАТА_РОЖДЕНИЯ,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001220,,text,chat,,,texts/txt_chat_001220.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001221,,text,chat,,,texts/txt_chat_001221.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001222,,text,chat,,,texts/txt_chat_001222.txt,,,8,"ГОРОД,ДАТА_РОЖДЕНИЯ,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001223,,text,chat,,,texts/txt_chat_001223.txt,,,4,"ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001224,,text,chat,,,texts/txt_chat_001224.txt,,,7,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001223,,text,chat,,,texts/txt_chat_001223.txt,,,5,"ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001224,,text,chat,,,texts/txt_chat_001224.txt,,,6,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001225,,text,chat,,,texts/txt_chat_001225.txt,,,7,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001226,,text,chat,,,texts/txt_chat_001226.txt,,,8,"ГОРОД,ДАТА_РОЖДЕНИЯ,ИМЯ,ИНДЕКС,КАРТА_PAN,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001227,,text,chat,,,texts/txt_chat_001227.txt,,,8,"ГОРОД,ДАТА_РОЖДЕНИЯ,ИМЯ,ИНДЕКС,КАРТА_PAN,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001228,,text,chat,,,texts/txt_chat_001228.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001229,,text,chat,,,texts/txt_chat_001229.txt,,,7,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001230,,text,chat,,,texts/txt_chat_001230.txt,,,5,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001231,,text,chat,,,texts/txt_chat_001231.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001231,,text,chat,,,texts/txt_chat_001231.txt,,,5,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001232,,text,chat,,,texts/txt_chat_001232.txt,,,7,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001233,,text,chat,,,texts/txt_chat_001233.txt,,,7,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001234,,text,chat,,,texts/txt_chat_001234.txt,,,3,"ДАТА_РОЖДЕНИЯ,КАРТА_CVV,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001235,,text,chat,,,texts/txt_chat_001235.txt,,,3,"ДАТА_РОЖДЕНИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001234,,text,chat,,,texts/txt_chat_001234.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001235,,text,chat,,,texts/txt_chat_001235.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001236,,text,chat,,,texts/txt_chat_001236.txt,,,5,"ГОРОД,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001237,,text,chat,,,texts/txt_chat_001237.txt,,,3,"ГОРОД,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001238,,text,chat,,,texts/txt_chat_001238.txt,,,7,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001238,,text,chat,,,texts/txt_chat_001238.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001239,,text,chat,,,texts/txt_chat_001239.txt,,,2,"ДАТА_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001240,,text,chat,,,texts/txt_chat_001240.txt,,,4,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001241,,text,chat,,,texts/txt_chat_001241.txt,,,3,"ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001241,,text,chat,,,texts/txt_chat_001241.txt,,,5,"ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001242,,text,chat,,,texts/txt_chat_001242.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001243,,text,chat,,,texts/txt_chat_001243.txt,,,8,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001244,,text,chat,,,texts/txt_chat_001244.txt,,,7,"ГОРОД,ДОМ_КВАРТИРА,КАРТА_CVV,КАРТА_PAN,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001243,,text,chat,,,texts/txt_chat_001243.txt,,,7,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001244,,text,chat,,,texts/txt_chat_001244.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001245,,text,chat,,,texts/txt_chat_001245.txt,,,3,"ДАТА_РОЖДЕНИЯ,ИНН_ФЛ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001246,,text,chat,,,texts/txt_chat_001246.txt,,,5,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001246,,text,chat,,,texts/txt_chat_001246.txt,,,7,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001247,,text,chat,,,texts/txt_chat_001247.txt,,,8,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001248,,text,chat,,,texts/txt_chat_001248.txt,,,4,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001249,,text,chat,,,texts/txt_chat_001249.txt,,,2,"ДАТА_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001250,,text,chat,,,texts/txt_chat_001250.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001251,,text,chat,,,texts/txt_chat_001251.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001252,,text,chat,,,texts/txt_chat_001252.txt,,,5,"ДОМ_КВАРТИРА,ПАСПОРТ_КЕМ_ВЫДАН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001252,,text,chat,,,texts/txt_chat_001252.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001253,,text,chat,,,texts/txt_chat_001253.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001254,,text,chat,,,texts/txt_chat_001254.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001255,,text,chat,,,texts/txt_chat_001255.txt,,,3,"ДАТА_РОЖДЕНИЯ,МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001256,,text,chat,,,texts/txt_chat_001256.txt,,,3,"ДАТА_РОЖДЕНИЯ,МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001257,,text,chat,,,texts/txt_chat_001257.txt,,,4,"ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001256,,text,chat,,,texts/txt_chat_001256.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001257,,text,chat,,,texts/txt_chat_001257.txt,,,6,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001258,,text,chat,,,texts/txt_chat_001258.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001259,,text,chat,,,texts/txt_chat_001259.txt,,,4,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001260,,text,chat,,,texts/txt_chat_001260.txt,,,4,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001261,,text,chat,,,texts/txt_chat_001261.txt,,,8,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001262,,text,chat,,,texts/txt_chat_001262.txt,,,2,"ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001263,,text,chat,,,texts/txt_chat_001263.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001262,,text,chat,,,texts/txt_chat_001262.txt,,,4,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001263,,text,chat,,,texts/txt_chat_001263.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001264,,text,chat,,,texts/txt_chat_001264.txt,,,5,"ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001265,,text,chat,,,texts/txt_chat_001265.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,КАРТА_PAN,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001266,,text,chat,,,texts/txt_chat_001266.txt,,,5,"КАРТА_PAN,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001267,,text,chat,,,texts/txt_chat_001267.txt,,,5,"ДАТА_РОЖДЕНИЯ,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001266,,text,chat,,,texts/txt_chat_001266.txt,,,7,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001267,,text,chat,,,texts/txt_chat_001267.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001268,,text,chat,,,texts/txt_chat_001268.txt,,,8,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001269,,text,chat,,,texts/txt_chat_001269.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001270,,text,chat,,,texts/txt_chat_001270.txt,,,4,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001271,,text,chat,,,texts/txt_chat_001271.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001272,,text,chat,,,texts/txt_chat_001272.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001273,,text,chat,,,texts/txt_chat_001273.txt,,,9,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,МЕСТО_РОЖДЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001271,,text,chat,,,texts/txt_chat_001271.txt,,,7,"EMAIL,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001272,,text,chat,,,texts/txt_chat_001272.txt,,,7,"EMAIL,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001273,,text,chat,,,texts/txt_chat_001273.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001274,,text,chat,,,texts/txt_chat_001274.txt,,,5,"ДАТА_РОЖДЕНИЯ,КАРТА_PIN,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001275,,text,chat,,,texts/txt_chat_001275.txt,,,8,"ДАТА_РОЖДЕНИЯ,ИМЯ,ИНН_ФЛ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001276,,text,chat,,,texts/txt_chat_001276.txt,,,4,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001277,,text,chat,,,texts/txt_chat_001277.txt,,,2,"МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001278,,text,chat,,,texts/txt_chat_001278.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001279,,text,chat,,,texts/txt_chat_001279.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001280,,text,chat,,,texts/txt_chat_001280.txt,,,12,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001280,,text,chat,,,texts/txt_chat_001280.txt,,,11,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001281,,text,chat,,,texts/txt_chat_001281.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001282,,text,chat,,,texts/txt_chat_001282.txt,,,6,"ГОРОД,ДОМ_КВАРТИРА,КАРТА_PAN,МЕСТО_РОЖДЕНИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001283,,text,chat,,,texts/txt_chat_001283.txt,,,5,"ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001284,,text,chat,,,texts/txt_chat_001284.txt,,,5,"МЕСТОПОЛОЖЕНИЕ,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001282,,text,chat,,,texts/txt_chat_001282.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001283,,text,chat,,,texts/txt_chat_001283.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001284,,text,chat,,,texts/txt_chat_001284.txt,,,7,"ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001285,,text,chat,,,texts/txt_chat_001285.txt,,,3,"ДАТА_РОЖДЕНИЯ,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001286,,text,chat,,,texts/txt_chat_001286.txt,,,10,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001287,,text,chat,,,texts/txt_chat_001287.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001288,,text,chat,,,texts/txt_chat_001288.txt,,,5,"ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001288,,text,chat,,,texts/txt_chat_001288.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001289,,text,chat,,,texts/txt_chat_001289.txt,,,7,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001290,,text,chat,,,texts/txt_chat_001290.txt,,,4,"ИМЯ,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001291,,text,chat,,,texts/txt_chat_001291.txt,,,5,"КАРТА_CVV,КАРТА_PAN,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001292,,text,chat,,,texts/txt_chat_001292.txt,,,5,"ДАТА_РОЖДЕНИЯ,КАРТА_CVV,КАРТА_PAN,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001291,,text,chat,,,texts/txt_chat_001291.txt,,,7,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001292,,text,chat,,,texts/txt_chat_001292.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001293,,text,chat,,,texts/txt_chat_001293.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001294,,text,chat,,,texts/txt_chat_001294.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001295,,text,chat,,,texts/txt_chat_001295.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001296,,text,chat,,,texts/txt_chat_001296.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001297,,text,chat,,,texts/txt_chat_001297.txt,,,5,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001298,,text,chat,,,texts/txt_chat_001298.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,КАРТА_PAN,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001299,,text,chat,,,texts/txt_chat_001299.txt,,,4,"ДОМ_КВАРТИРА,КАРТА_CVV,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001298,,text,chat,,,texts/txt_chat_001298.txt,,,7,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,КАРТА_PAN,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001299,,text,chat,,,texts/txt_chat_001299.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_CVV,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001300,,text,chat,,,texts/txt_chat_001300.txt,,,7,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001301,,text,chat,,,texts/txt_chat_001301.txt,,,6,"ИМЯ,КАРТА_CVV,КАРТА_PAN,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001302,,text,chat,,,texts/txt_chat_001302.txt,,,4,"ГОРОД,ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001303,,text,chat,,,texts/txt_chat_001303.txt,,,4,"КАРТА_PAN,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001304,,text,chat,,,texts/txt_chat_001304.txt,,,5,"ДАТА_РОЖДЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001302,,text,chat,,,texts/txt_chat_001302.txt,,,6,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001303,,text,chat,,,texts/txt_chat_001303.txt,,,5,"КАРТА_PAN,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001304,,text,chat,,,texts/txt_chat_001304.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001305,,text,chat,,,texts/txt_chat_001305.txt,,,6,"ИМЯ,ИНН_ФЛ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001306,,text,chat,,,texts/txt_chat_001306.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001307,,text,chat,,,texts/txt_chat_001307.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
@@ -1310,74 +1310,74 @@ txt_chat_001308,,text,chat,,,texts/txt_chat_001308.txt,,,7,"ИМЯ,КАРТА_CV
 txt_chat_001309,,text,chat,,,texts/txt_chat_001309.txt,,,4,"ГОРОД,ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001310,,text,chat,,,texts/txt_chat_001310.txt,,,6,"ДАТА_РОЖДЕНИЯ,КАРТА_CVV,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001311,,text,chat,,,texts/txt_chat_001311.txt,,,8,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001312,,text,chat,,,texts/txt_chat_001312.txt,,,3,"ДАТА_РОЖДЕНИЯ,МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001312,,text,chat,,,texts/txt_chat_001312.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001313,,text,chat,,,texts/txt_chat_001313.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001314,,text,chat,,,texts/txt_chat_001314.txt,,,4,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001315,,text,chat,,,texts/txt_chat_001315.txt,,,4,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001316,,text,chat,,,texts/txt_chat_001316.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001317,,text,chat,,,texts/txt_chat_001317.txt,,,13,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001318,,text,chat,,,texts/txt_chat_001318.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001317,,text,chat,,,texts/txt_chat_001317.txt,,,12,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001318,,text,chat,,,texts/txt_chat_001318.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001319,,text,chat,,,texts/txt_chat_001319.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001320,,text,chat,,,texts/txt_chat_001320.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001320,,text,chat,,,texts/txt_chat_001320.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001321,,text,chat,,,texts/txt_chat_001321.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001322,,text,chat,,,texts/txt_chat_001322.txt,,,9,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001322,,text,chat,,,texts/txt_chat_001322.txt,,,8,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001323,,text,chat,,,texts/txt_chat_001323.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001324,,text,chat,,,texts/txt_chat_001324.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001325,,text,chat,,,texts/txt_chat_001325.txt,,,3,"ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001326,,text,chat,,,texts/txt_chat_001326.txt,,,6,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001324,,text,chat,,,texts/txt_chat_001324.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001325,,text,chat,,,texts/txt_chat_001325.txt,,,4,"EMAIL,ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001326,,text,chat,,,texts/txt_chat_001326.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001327,,text,chat,,,texts/txt_chat_001327.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001328,,text,chat,,,texts/txt_chat_001328.txt,,,2,"КАРТА_PAN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001329,,text,chat,,,texts/txt_chat_001329.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001330,,text,chat,,,texts/txt_chat_001330.txt,,,3,"ДАТА_РОЖДЕНИЯ,КАРТА_PAN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001331,,text,chat,,,texts/txt_chat_001331.txt,,,12,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,КАРТА_PAN,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001332,,text,chat,,,texts/txt_chat_001332.txt,,,2,"ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001333,,text,chat,,,texts/txt_chat_001333.txt,,,2,"МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001329,,text,chat,,,texts/txt_chat_001329.txt,,,7,"ДОМ_КВАРТИРА,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001330,,text,chat,,,texts/txt_chat_001330.txt,,,7,"EMAIL,ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001331,,text,chat,,,texts/txt_chat_001331.txt,,,11,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,КАРТА_PAN,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001332,,text,chat,,,texts/txt_chat_001332.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001333,,text,chat,,,texts/txt_chat_001333.txt,,,4,"ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001334,,text,chat,,,texts/txt_chat_001334.txt,,,4,"ИМЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001335,,text,chat,,,texts/txt_chat_001335.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001335,,text,chat,,,texts/txt_chat_001335.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001336,,text,chat,,,texts/txt_chat_001336.txt,,,6,"ГОРОД,ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001337,,text,chat,,,texts/txt_chat_001337.txt,,,5,"ИМЯ,КАРТА_PAN,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001338,,text,chat,,,texts/txt_chat_001338.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001339,,text,chat,,,texts/txt_chat_001339.txt,,,7,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001340,,text,chat,,,texts/txt_chat_001340.txt,,,7,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001341,,text,chat,,,texts/txt_chat_001341.txt,,,5,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001342,,text,chat,,,texts/txt_chat_001342.txt,,,11,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001343,,text,chat,,,texts/txt_chat_001343.txt,,,3,"ИНН_ФЛ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001344,,text,chat,,,texts/txt_chat_001344.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001341,,text,chat,,,texts/txt_chat_001341.txt,,,6,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001342,,text,chat,,,texts/txt_chat_001342.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001343,,text,chat,,,texts/txt_chat_001343.txt,,,5,"ИМЯ,ИНН_ФЛ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001344,,text,chat,,,texts/txt_chat_001344.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001345,,text,chat,,,texts/txt_chat_001345.txt,,,4,"ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001346,,text,chat,,,texts/txt_chat_001346.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001347,,text,chat,,,texts/txt_chat_001347.txt,,,4,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001348,,text,chat,,,texts/txt_chat_001348.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001348,,text,chat,,,texts/txt_chat_001348.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001349,,text,chat,,,texts/txt_chat_001349.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001350,,text,chat,,,texts/txt_chat_001350.txt,,,4,"ДАТА_РОЖДЕНИЯ,КАРТА_PIN,МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001351,,text,chat,,,texts/txt_chat_001351.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001352,,text,chat,,,texts/txt_chat_001352.txt,,,12,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001353,,text,chat,,,texts/txt_chat_001353.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001354,,text,chat,,,texts/txt_chat_001354.txt,,,4,"МЕСТО_РОЖДЕНИЯ,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001355,,text,chat,,,texts/txt_chat_001355.txt,,,4,"МЕСТО_РОЖДЕНИЯ,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001352,,text,chat,,,texts/txt_chat_001352.txt,,,11,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001353,,text,chat,,,texts/txt_chat_001353.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001354,,text,chat,,,texts/txt_chat_001354.txt,,,6,"ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001355,,text,chat,,,texts/txt_chat_001355.txt,,,6,"ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001356,,text,chat,,,texts/txt_chat_001356.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001357,,text,chat,,,texts/txt_chat_001357.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001358,,text,chat,,,texts/txt_chat_001358.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001359,,text,chat,,,texts/txt_chat_001359.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001360,,text,chat,,,texts/txt_chat_001360.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001361,,text,chat,,,texts/txt_chat_001361.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001362,,text,chat,,,texts/txt_chat_001362.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001363,,text,chat,,,texts/txt_chat_001363.txt,,,3,"ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001364,,text,chat,,,texts/txt_chat_001364.txt,,,2,"ДАТА_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001361,,text,chat,,,texts/txt_chat_001361.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001362,,text,chat,,,texts/txt_chat_001362.txt,,,7,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001363,,text,chat,,,texts/txt_chat_001363.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001364,,text,chat,,,texts/txt_chat_001364.txt,,,5,"EMAIL,ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001365,,text,chat,,,texts/txt_chat_001365.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001366,,text,chat,,,texts/txt_chat_001366.txt,,,4,"ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001367,,text,chat,,,texts/txt_chat_001367.txt,,,9,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001368,,text,chat,,,texts/txt_chat_001368.txt,,,4,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001366,,text,chat,,,texts/txt_chat_001366.txt,,,6,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001367,,text,chat,,,texts/txt_chat_001367.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001368,,text,chat,,,texts/txt_chat_001368.txt,,,5,"EMAIL,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001369,,text,chat,,,texts/txt_chat_001369.txt,,,7,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001370,,text,chat,,,texts/txt_chat_001370.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001370,,text,chat,,,texts/txt_chat_001370.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001371,,text,chat,,,texts/txt_chat_001371.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001372,,text,chat,,,texts/txt_chat_001372.txt,,,4,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001373,,text,chat,,,texts/txt_chat_001373.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001374,,text,chat,,,texts/txt_chat_001374.txt,,,11,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001374,,text,chat,,,texts/txt_chat_001374.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001375,,text,chat,,,texts/txt_chat_001375.txt,,,2,"КАРТА_PAN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001376,,text,chat,,,texts/txt_chat_001376.txt,,,2,"КАРТА_PAN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001377,,text,chat,,,texts/txt_chat_001377.txt,,,5,"ДАТА_РОЖДЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001378,,text,chat,,,texts/txt_chat_001378.txt,,,13,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001379,,text,chat,,,texts/txt_chat_001379.txt,,,13,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001377,,text,chat,,,texts/txt_chat_001377.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001378,,text,chat,,,texts/txt_chat_001378.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001379,,text,chat,,,texts/txt_chat_001379.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001380,,text,chat,,,texts/txt_chat_001380.txt,,,6,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001381,,text,chat,,,texts/txt_chat_001381.txt,,,6,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001382,,text,chat,,,texts/txt_chat_001382.txt,,,6,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
@@ -1385,16 +1385,16 @@ txt_chat_001383,,text,chat,,,texts/txt_chat_001383.txt,,,12,"ГОРОД,ДАТА
 txt_chat_001384,,text,chat,,,texts/txt_chat_001384.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001385,,text,chat,,,texts/txt_chat_001385.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001386,,text,chat,,,texts/txt_chat_001386.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001387,,text,chat,,,texts/txt_chat_001387.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001388,,text,chat,,,texts/txt_chat_001388.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001389,,text,chat,,,texts/txt_chat_001389.txt,,,8,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001390,,text,chat,,,texts/txt_chat_001390.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,МЕСТОПОЛОЖЕНИЕ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001387,,text,chat,,,texts/txt_chat_001387.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001388,,text,chat,,,texts/txt_chat_001388.txt,,,4,"ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001389,,text,chat,,,texts/txt_chat_001389.txt,,,9,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001390,,text,chat,,,texts/txt_chat_001390.txt,,,7,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,МЕСТОПОЛОЖЕНИЕ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001391,,text,chat,,,texts/txt_chat_001391.txt,,,8,"ДАТА_РОЖДЕНИЯ,ИМЯ,ИНН_ФЛ,КАРТА_CVV,КАРТА_PAN,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001392,,text,chat,,,texts/txt_chat_001392.txt,,,3,"ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001393,,text,chat,,,texts/txt_chat_001393.txt,,,8,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,КАРТА_PAN,МЕСТО_РОЖДЕНИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001394,,text,chat,,,texts/txt_chat_001394.txt,,,2,"ИНН_ФЛ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001395,,text,chat,,,texts/txt_chat_001395.txt,,,5,"ИМЯ,ИНН_ФЛ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001396,,text,chat,,,texts/txt_chat_001396.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001392,,text,chat,,,texts/txt_chat_001392.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001393,,text,chat,,,texts/txt_chat_001393.txt,,,7,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,КАРТА_PAN,МЕСТО_РОЖДЕНИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001394,,text,chat,,,texts/txt_chat_001394.txt,,,8,"EMAIL,ВУ_НОМЕР,ВУ_СЕРИЯ,ИМЯ,ИНН_ФЛ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001395,,text,chat,,,texts/txt_chat_001395.txt,,,6,"ИМЯ,ИНН_ФЛ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001396,,text,chat,,,texts/txt_chat_001396.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,СТРАНА,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001397,,text,chat,,,texts/txt_chat_001397.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001398,,text,chat,,,texts/txt_chat_001398.txt,,,6,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001399,,text,chat,,,texts/txt_chat_001399.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
@@ -1402,49 +1402,49 @@ txt_chat_001400,,text,chat,,,texts/txt_chat_001400.txt,,,4,"ДОМ_КВАРТИ�
 txt_chat_001401,,text,chat,,,texts/txt_chat_001401.txt,,,4,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001402,,text,chat,,,texts/txt_chat_001402.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001403,,text,chat,,,texts/txt_chat_001403.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001404,,text,chat,,,texts/txt_chat_001404.txt,,,5,"ГОРОД,ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001404,,text,chat,,,texts/txt_chat_001404.txt,,,4,"ГОРОД,ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001405,,text,chat,,,texts/txt_chat_001405.txt,,,4,"ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001406,,text,chat,,,texts/txt_chat_001406.txt,,,4,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001407,,text,chat,,,texts/txt_chat_001407.txt,,,3,"ДАТА_РОЖДЕНИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001408,,text,chat,,,texts/txt_chat_001408.txt,,,4,"ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001407,,text,chat,,,texts/txt_chat_001407.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001408,,text,chat,,,texts/txt_chat_001408.txt,,,6,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001409,,text,chat,,,texts/txt_chat_001409.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001410,,text,chat,,,texts/txt_chat_001410.txt,,,7,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,ПАСПОРТ_КЕМ_ВЫДАН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001411,,text,chat,,,texts/txt_chat_001411.txt,,,4,"ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001410,,text,chat,,,texts/txt_chat_001410.txt,,,9,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001411,,text,chat,,,texts/txt_chat_001411.txt,,,6,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001412,,text,chat,,,texts/txt_chat_001412.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001413,,text,chat,,,texts/txt_chat_001413.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001414,,text,chat,,,texts/txt_chat_001414.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,КАРТА_PAN,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001415,,text,chat,,,texts/txt_chat_001415.txt,,,12,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001414,,text,chat,,,texts/txt_chat_001414.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,КАРТА_PAN,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001415,,text,chat,,,texts/txt_chat_001415.txt,,,11,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001416,,text,chat,,,texts/txt_chat_001416.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001417,,text,chat,,,texts/txt_chat_001417.txt,,,4,"ИМЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001418,,text,chat,,,texts/txt_chat_001418.txt,,,4,"ИМЯ,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001419,,text,chat,,,texts/txt_chat_001419.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001420,,text,chat,,,texts/txt_chat_001420.txt,,,6,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001421,,text,chat,,,texts/txt_chat_001421.txt,,,4,"ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001422,,text,chat,,,texts/txt_chat_001422.txt,,,3,"ДАТА_РОЖДЕНИЯ,КАРТА_PAN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001423,,text,chat,,,texts/txt_chat_001423.txt,,,12,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001422,,text,chat,,,texts/txt_chat_001422.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001423,,text,chat,,,texts/txt_chat_001423.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001424,,text,chat,,,texts/txt_chat_001424.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001425,,text,chat,,,texts/txt_chat_001425.txt,,,7,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001426,,text,chat,,,texts/txt_chat_001426.txt,,,3,"ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001427,,text,chat,,,texts/txt_chat_001427.txt,,,4,"МЕСТО_РОЖДЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001428,,text,chat,,,texts/txt_chat_001428.txt,,,2,"КАРТА_PAN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001427,,text,chat,,,texts/txt_chat_001427.txt,,,6,"ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001428,,text,chat,,,texts/txt_chat_001428.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001429,,text,chat,,,texts/txt_chat_001429.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001430,,text,chat,,,texts/txt_chat_001430.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001431,,text,chat,,,texts/txt_chat_001431.txt,,,7,"ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001432,,text,chat,,,texts/txt_chat_001432.txt,,,8,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001431,,text,chat,,,texts/txt_chat_001431.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001432,,text,chat,,,texts/txt_chat_001432.txt,,,9,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001433,,text,chat,,,texts/txt_chat_001433.txt,,,3,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001434,,text,chat,,,texts/txt_chat_001434.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001435,,text,chat,,,texts/txt_chat_001435.txt,,,5,"ИМЯ,КАРТА_PAN,КАРТА_PIN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001436,,text,chat,,,texts/txt_chat_001436.txt,,,10,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001437,,text,chat,,,texts/txt_chat_001437.txt,,,5,"ИМЯ,ИНН_ФЛ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001438,,text,chat,,,texts/txt_chat_001438.txt,,,5,"ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001438,,text,chat,,,texts/txt_chat_001438.txt,,,5,"ДОМ_КВАРТИРА,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001439,,text,chat,,,texts/txt_chat_001439.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001440,,text,chat,,,texts/txt_chat_001440.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,ИНН_ФЛ,МЕСТО_РОЖДЕНИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001440,,text,chat,,,texts/txt_chat_001440.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001441,,text,chat,,,texts/txt_chat_001441.txt,,,7,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001442,,text,chat,,,texts/txt_chat_001442.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001443,,text,chat,,,texts/txt_chat_001443.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001444,,text,chat,,,texts/txt_chat_001444.txt,,,6,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001445,,text,chat,,,texts/txt_chat_001445.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНН_ФЛ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001446,,text,chat,,,texts/txt_chat_001446.txt,,,13,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001446,,text,chat,,,texts/txt_chat_001446.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001447,,text,chat,,,texts/txt_chat_001447.txt,,,2,"МЕСТО_РОЖДЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001448,,text,chat,,,texts/txt_chat_001448.txt,,,4,"ИМЯ,КАРТА_CVV,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001449,,text,chat,,,texts/txt_chat_001449.txt,,,5,"ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
@@ -1453,41 +1453,41 @@ txt_chat_001451,,text,chat,,,texts/txt_chat_001451.txt,,,5,"ИМЯ,КАРТА_PA
 txt_chat_001452,,text,chat,,,texts/txt_chat_001452.txt,,,4,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001453,,text,chat,,,texts/txt_chat_001453.txt,,,4,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001454,,text,chat,,,texts/txt_chat_001454.txt,,,2,"ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001455,,text,chat,,,texts/txt_chat_001455.txt,,,8,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001456,,text,chat,,,texts/txt_chat_001456.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,МЕСТО_РОЖДЕНИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001455,,text,chat,,,texts/txt_chat_001455.txt,,,9,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001456,,text,chat,,,texts/txt_chat_001456.txt,,,10,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,МЕСТО_РОЖДЕНИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001457,,text,chat,,,texts/txt_chat_001457.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001458,,text,chat,,,texts/txt_chat_001458.txt,,,3,"ИМЯ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001459,,text,chat,,,texts/txt_chat_001459.txt,,,5,"ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001459,,text,chat,,,texts/txt_chat_001459.txt,,,7,"EMAIL,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ТЕЛЕФОН,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001460,,text,chat,,,texts/txt_chat_001460.txt,,,3,"ДАТА_РОЖДЕНИЯ,КАРТА_PAN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001461,,text,chat,,,texts/txt_chat_001461.txt,,,7,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_CVV,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001461,,text,chat,,,texts/txt_chat_001461.txt,,,6,"ДОМ_КВАРТИРА,ИМЯ,КАРТА_CVV,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001462,,text,chat,,,texts/txt_chat_001462.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001463,,text,chat,,,texts/txt_chat_001463.txt,,,6,"ИНН_ФЛ,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001464,,text,chat,,,texts/txt_chat_001464.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИНДЕКС,ИНН_ФЛ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001465,,text,chat,,,texts/txt_chat_001465.txt,,,4,"ИНН_ФЛ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001466,,text,chat,,,texts/txt_chat_001466.txt,,,9,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001463,,text,chat,,,texts/txt_chat_001463.txt,,,8,"ИМЯ,ИНН_ФЛ,ОТЧЕСТВО,ПАСПОРТ_КЕМ_ВЫДАН,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001464,,text,chat,,,texts/txt_chat_001464.txt,,,10,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ИНН_ФЛ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001465,,text,chat,,,texts/txt_chat_001465.txt,,,6,"ИМЯ,ИНН_ФЛ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001466,,text,chat,,,texts/txt_chat_001466.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001467,,text,chat,,,texts/txt_chat_001467.txt,,,4,"ИМЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001468,,text,chat,,,texts/txt_chat_001468.txt,,,4,"ИМЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001469,,text,chat,,,texts/txt_chat_001469.txt,,,3,"ДОМ_КВАРТИРА,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001470,,text,chat,,,texts/txt_chat_001470.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001471,,text,chat,,,texts/txt_chat_001471.txt,,,8,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001472,,text,chat,,,texts/txt_chat_001472.txt,,,12,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001473,,text,chat,,,texts/txt_chat_001473.txt,,,2,"СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001471,,text,chat,,,texts/txt_chat_001471.txt,,,7,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001472,,text,chat,,,texts/txt_chat_001472.txt,,,11,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001473,,text,chat,,,texts/txt_chat_001473.txt,,,4,"ИМЯ,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001474,,text,chat,,,texts/txt_chat_001474.txt,,,8,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001475,,text,chat,,,texts/txt_chat_001475.txt,,,9,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001476,,text,chat,,,texts/txt_chat_001476.txt,,,6,"ДОМ_КВАРТИРА,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001475,,text,chat,,,texts/txt_chat_001475.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001476,,text,chat,,,texts/txt_chat_001476.txt,,,5,"ДОМ_КВАРТИРА,СТРАНА,ТЕЛЕФОН,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001477,,text,chat,,,texts/txt_chat_001477.txt,,,4,"ИМЯ,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001478,,text,chat,,,texts/txt_chat_001478.txt,,,8,"ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001479,,text,chat,,,texts/txt_chat_001479.txt,,,6,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,ОТЧЕСТВО,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001480,,text,chat,,,texts/txt_chat_001480.txt,,,3,"ДАТА_РОЖДЕНИЯ,ИНДЕКС,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001480,,text,chat,,,texts/txt_chat_001480.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001481,,text,chat,,,texts/txt_chat_001481.txt,,,7,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,КАРТА_PIN,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001482,,text,chat,,,texts/txt_chat_001482.txt,,,5,"ИМЯ,МЕСТО_РОЖДЕНИЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001483,,text,chat,,,texts/txt_chat_001483.txt,,,6,"ДАТА_РОЖДЕНИЯ,КАРТА_CVV,МЕСТО_РОЖДЕНИЯ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001482,,text,chat,,,texts/txt_chat_001482.txt,,,7,"ИМЯ,МЕСТО_РОЖДЕНИЯ,МЕСТОПОЛОЖЕНИЕ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
+txt_chat_001483,,text,chat,,,texts/txt_chat_001483.txt,,,8,"ДАТА_РОЖДЕНИЯ,ИМЯ,КАРТА_CVV,МЕСТО_РОЖДЕНИЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001484,,text,chat,,,texts/txt_chat_001484.txt,,,3,"ДАТА_РОЖДЕНИЯ,КАРТА_PAN,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
-txt_chat_001485,,text,chat,,,texts/txt_chat_001485.txt,,,8,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
-txt_chat_001486,,text,chat,,,texts/txt_chat_001486.txt,,,13,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
+txt_chat_001485,,text,chat,,,texts/txt_chat_001485.txt,,,7,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001486,,text,chat,,,texts/txt_chat_001486.txt,,,12,"ГОРОД,ДОМ_КВАРТИРА,ИМЯ,ИНДЕКС,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001487,,text,chat,,,texts/txt_chat_001487.txt,,,6,"ГОРОД,ИМЯ,КАРТА_CVV,КАРТА_PAN,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001488,,text,chat,,,texts/txt_chat_001488.txt,,,9,"ГОРОД,ДАТА_РОЖДЕНИЯ,ДОМ_КВАРТИРА,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,УЛИЦА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
-txt_chat_001489,,text,chat,,,texts/txt_chat_001489.txt,,,5,"ГОРОД,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
+txt_chat_001489,,text,chat,,,texts/txt_chat_001489.txt,,,7,"ГОРОД,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,СТРАНА,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,train
 txt_chat_001490,,text,chat,,,texts/txt_chat_001490.txt,,,5,"ДОМ_КВАРТИРА,ИМЯ,ИНН_ФЛ,ОТЧЕСТВО,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,test
 txt_chat_001491,,text,chat,,,texts/txt_chat_001491.txt,,,5,"ДАТА_РОЖДЕНИЯ,ИМЯ,ОТЧЕСТВО,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
 txt_chat_001492,,text,chat,,,texts/txt_chat_001492.txt,,,3,"ДАТА_РОЖДЕНИЯ,ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ,ФАМИЛИЯ",Powpowpow23/ru-pii-ner-data,Apache-2.0,val
@@ -1774,11 +1774,11 @@ txt_log_000272,,text,log,,,texts/txt_log_000272.txt,,,0,,own generator,CC0-1.0,t
 txt_log_000273,,text,log,,,texts/txt_log_000273.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000274,,text,log,,,texts/txt_log_000274.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000275,,text,log,,,texts/txt_log_000275.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000276,,text,log,,,texts/txt_log_000276.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000277,,text,log,,,texts/txt_log_000277.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000278,,text,log,,,texts/txt_log_000278.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000279,,text,log,,,texts/txt_log_000279.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000280,,text,log,,,texts/txt_log_000280.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000276,,text,log,,,texts/txt_log_000276.txt,,,0,,own generator,CC0-1.0,val
+txt_log_000277,,text,log,,,texts/txt_log_000277.txt,,,0,,own generator,CC0-1.0,val
+txt_log_000278,,text,log,,,texts/txt_log_000278.txt,,,0,,own generator,CC0-1.0,val
+txt_log_000279,,text,log,,,texts/txt_log_000279.txt,,,0,,own generator,CC0-1.0,val
+txt_log_000280,,text,log,,,texts/txt_log_000280.txt,,,0,,own generator,CC0-1.0,val
 txt_log_000281,,text,log,,,texts/txt_log_000281.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000282,,text,log,,,texts/txt_log_000282.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000283,,text,log,,,texts/txt_log_000283.txt,,,0,,own generator,CC0-1.0,train
@@ -1984,11 +1984,11 @@ txt_log_000482,,text,log,,,texts/txt_log_000482.txt,,,0,,own generator,CC0-1.0,v
 txt_log_000483,,text,log,,,texts/txt_log_000483.txt,,,0,,own generator,CC0-1.0,val
 txt_log_000484,,text,log,,,texts/txt_log_000484.txt,,,0,,own generator,CC0-1.0,val
 txt_log_000485,,text,log,,,texts/txt_log_000485.txt,,,0,,own generator,CC0-1.0,val
-txt_log_000486,,text,log,,,texts/txt_log_000486.txt,,,0,,own generator,CC0-1.0,test
-txt_log_000487,,text,log,,,texts/txt_log_000487.txt,,,0,,own generator,CC0-1.0,test
-txt_log_000488,,text,log,,,texts/txt_log_000488.txt,,,0,,own generator,CC0-1.0,test
-txt_log_000489,,text,log,,,texts/txt_log_000489.txt,,,0,,own generator,CC0-1.0,test
-txt_log_000490,,text,log,,,texts/txt_log_000490.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000486,,text,log,,,texts/txt_log_000486.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000487,,text,log,,,texts/txt_log_000487.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000488,,text,log,,,texts/txt_log_000488.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000489,,text,log,,,texts/txt_log_000489.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000490,,text,log,,,texts/txt_log_000490.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000491,,text,log,,,texts/txt_log_000491.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000492,,text,log,,,texts/txt_log_000492.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000493,,text,log,,,texts/txt_log_000493.txt,,,0,,own generator,CC0-1.0,train
@@ -2049,11 +2049,11 @@ txt_log_000547,,text,log,,,texts/txt_log_000547.txt,,,0,,own generator,CC0-1.0,t
 txt_log_000548,,text,log,,,texts/txt_log_000548.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000549,,text,log,,,texts/txt_log_000549.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000550,,text,log,,,texts/txt_log_000550.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000551,,text,log,,,texts/txt_log_000551.txt,,,0,,own generator,CC0-1.0,test
-txt_log_000552,,text,log,,,texts/txt_log_000552.txt,,,0,,own generator,CC0-1.0,test
-txt_log_000553,,text,log,,,texts/txt_log_000553.txt,,,0,,own generator,CC0-1.0,test
-txt_log_000554,,text,log,,,texts/txt_log_000554.txt,,,0,,own generator,CC0-1.0,test
-txt_log_000555,,text,log,,,texts/txt_log_000555.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000551,,text,log,,,texts/txt_log_000551.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000552,,text,log,,,texts/txt_log_000552.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000553,,text,log,,,texts/txt_log_000553.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000554,,text,log,,,texts/txt_log_000554.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000555,,text,log,,,texts/txt_log_000555.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000556,,text,log,,,texts/txt_log_000556.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000557,,text,log,,,texts/txt_log_000557.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000558,,text,log,,,texts/txt_log_000558.txt,,,0,,own generator,CC0-1.0,train
@@ -2084,11 +2084,11 @@ txt_log_000582,,text,log,,,texts/txt_log_000582.txt,,,0,,own generator,CC0-1.0,t
 txt_log_000583,,text,log,,,texts/txt_log_000583.txt,,,0,,own generator,CC0-1.0,test
 txt_log_000584,,text,log,,,texts/txt_log_000584.txt,,,0,,own generator,CC0-1.0,test
 txt_log_000585,,text,log,,,texts/txt_log_000585.txt,,,0,,own generator,CC0-1.0,test
-txt_log_000586,,text,log,,,texts/txt_log_000586.txt,,,0,,own generator,CC0-1.0,val
-txt_log_000587,,text,log,,,texts/txt_log_000587.txt,,,0,,own generator,CC0-1.0,val
-txt_log_000588,,text,log,,,texts/txt_log_000588.txt,,,0,,own generator,CC0-1.0,val
-txt_log_000589,,text,log,,,texts/txt_log_000589.txt,,,0,,own generator,CC0-1.0,val
-txt_log_000590,,text,log,,,texts/txt_log_000590.txt,,,0,,own generator,CC0-1.0,val
+txt_log_000586,,text,log,,,texts/txt_log_000586.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000587,,text,log,,,texts/txt_log_000587.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000588,,text,log,,,texts/txt_log_000588.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000589,,text,log,,,texts/txt_log_000589.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000590,,text,log,,,texts/txt_log_000590.txt,,,0,,own generator,CC0-1.0,test
 txt_log_000591,,text,log,,,texts/txt_log_000591.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000592,,text,log,,,texts/txt_log_000592.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000593,,text,log,,,texts/txt_log_000593.txt,,,0,,own generator,CC0-1.0,train
@@ -2139,11 +2139,11 @@ txt_log_000637,,text,log,,,texts/txt_log_000637.txt,,,0,,own generator,CC0-1.0,t
 txt_log_000638,,text,log,,,texts/txt_log_000638.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000639,,text,log,,,texts/txt_log_000639.txt,,,0,,own generator,CC0-1.0,train
 txt_log_000640,,text,log,,,texts/txt_log_000640.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000641,,text,log,,,texts/txt_log_000641.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000642,,text,log,,,texts/txt_log_000642.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000643,,text,log,,,texts/txt_log_000643.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000644,,text,log,,,texts/txt_log_000644.txt,,,0,,own generator,CC0-1.0,train
-txt_log_000645,,text,log,,,texts/txt_log_000645.txt,,,0,,own generator,CC0-1.0,train
+txt_log_000641,,text,log,,,texts/txt_log_000641.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000642,,text,log,,,texts/txt_log_000642.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000643,,text,log,,,texts/txt_log_000643.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000644,,text,log,,,texts/txt_log_000644.txt,,,0,,own generator,CC0-1.0,test
+txt_log_000645,,text,log,,,texts/txt_log_000645.txt,,,0,,own generator,CC0-1.0,test
 txt_log_000646,,text,log,,,texts/txt_log_000646.txt,,,0,,own generator,CC0-1.0,val
 txt_log_000647,,text,log,,,texts/txt_log_000647.txt,,,0,,own generator,CC0-1.0,val
 txt_log_000648,,text,log,,,texts/txt_log_000648.txt,,,0,,own generator,CC0-1.0,val
@@ -2945,12 +2945,12 @@ txt_document_000743,,text,document,,,texts/txt_document_000743.txt,,,2,"ПАСП
 txt_document_000744,,text,document,,,texts/txt_document_000744.txt,,,3,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ТЕЛЕФОН",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000745,,text,document,,,texts/txt_document_000745.txt,,,3,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Sanorian/ru-pii-synthetic,MIT,train
 txt_document_000746,,text,document,,,texts/txt_document_000746.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,train
-txt_document_000747,,text,document,,,texts/txt_document_000747.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
+txt_document_000747,,text,document,,,texts/txt_document_000747.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,train
 txt_document_000748,,text,document,,,texts/txt_document_000748.txt,,,3,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ТЕЛЕФОН",Sanorian/ru-pii-synthetic,MIT,val
 txt_document_000749,,text,document,,,texts/txt_document_000749.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,val
 txt_document_000750,,text,document,,,texts/txt_document_000750.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000751,,text,document,,,texts/txt_document_000751.txt,,,5,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Sanorian/ru-pii-synthetic,MIT,train
-txt_document_000752,,text,document,,,texts/txt_document_000752.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,val
+txt_document_000752,,text,document,,,texts/txt_document_000752.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000753,,text,document,,,texts/txt_document_000753.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,val
 txt_document_000754,,text,document,,,texts/txt_document_000754.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000755,,text,document,,,texts/txt_document_000755.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
@@ -2969,12 +2969,12 @@ txt_document_000767,,text,document,,,texts/txt_document_000767.txt,,,2,"ПАСП
 txt_document_000768,,text,document,,,texts/txt_document_000768.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000769,,text,document,,,texts/txt_document_000769.txt,,,3,"ИНН_ЮЛ,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,train
 txt_document_000770,,text,document,,,texts/txt_document_000770.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,val
-txt_document_000771,,text,document,,,texts/txt_document_000771.txt,,,3,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Sanorian/ru-pii-synthetic,MIT,train
+txt_document_000771,,text,document,,,texts/txt_document_000771.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Sanorian/ru-pii-synthetic,MIT,train
 txt_document_000772,,text,document,,,texts/txt_document_000772.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000773,,text,document,,,texts/txt_document_000773.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000774,,text,document,,,texts/txt_document_000774.txt,,,1,EMAIL,Sanorian/ru-pii-synthetic,MIT,val
 txt_document_000775,,text,document,,,texts/txt_document_000775.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,val
-txt_document_000776,,text,document,,,texts/txt_document_000776.txt,,,3,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Sanorian/ru-pii-synthetic,MIT,train
+txt_document_000776,,text,document,,,texts/txt_document_000776.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Sanorian/ru-pii-synthetic,MIT,train
 txt_document_000777,,text,document,,,texts/txt_document_000777.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000778,,text,document,,,texts/txt_document_000778.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000779,,text,document,,,texts/txt_document_000779.txt,,,1,EMAIL,Sanorian/ru-pii-synthetic,MIT,val
@@ -2986,8 +2986,8 @@ txt_document_000784,,text,document,,,texts/txt_document_000784.txt,,,2,"ПАСП
 txt_document_000785,,text,document,,,texts/txt_document_000785.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000786,,text,document,,,texts/txt_document_000786.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,val
 txt_document_000787,,text,document,,,texts/txt_document_000787.txt,,,3,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ТЕЛЕФОН",Sanorian/ru-pii-synthetic,MIT,test
-txt_document_000788,,text,document,,,texts/txt_document_000788.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,train
-txt_document_000789,,text,document,,,texts/txt_document_000789.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
+txt_document_000788,,text,document,,,texts/txt_document_000788.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
+txt_document_000789,,text,document,,,texts/txt_document_000789.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,val
 txt_document_000790,,text,document,,,texts/txt_document_000790.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000791,,text,document,,,texts/txt_document_000791.txt,,,3,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Sanorian/ru-pii-synthetic,MIT,train
 txt_document_000792,,text,document,,,texts/txt_document_000792.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,val
@@ -2996,7 +2996,7 @@ txt_document_000794,,text,document,,,texts/txt_document_000794.txt,,,4,"ПАСП
 txt_document_000795,,text,document,,,texts/txt_document_000795.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000796,,text,document,,,texts/txt_document_000796.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,train
 txt_document_000797,,text,document,,,texts/txt_document_000797.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
-txt_document_000798,,text,document,,,texts/txt_document_000798.txt,,,3,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Sanorian/ru-pii-synthetic,MIT,train
+txt_document_000798,,text,document,,,texts/txt_document_000798.txt,,,5,"ИМЯ,ОТЧЕСТВО,ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ,ФАМИЛИЯ",Sanorian/ru-pii-synthetic,MIT,train
 txt_document_000799,,text,document,,,texts/txt_document_000799.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 txt_document_000800,,text,document,,,texts/txt_document_000800.txt,,,2,"ПАСПОРТ_НОМЕР,ПАСПОРТ_СЕРИЯ",Sanorian/ru-pii-synthetic,MIT,test
 img_scan_0001,,image,scan,,,images/scan/img_scan_0001.png,1,1,15,"IBAN,SWIFT,БАНК,БИК,ДОЛЖНОСТЬ,ИМЯ,ИНН_ЮЛ,КОРР_СЧЕТ,ОГРН,ОРГАНИЗАЦИЯ,ОТРАСЛЬ,ОТЧЕСТВО,РАСЧЕТНЫЙ_СЧЕТ,ТЕЛЕФОН,ФАМИЛИЯ",own renderer,CC0-1.0,train
