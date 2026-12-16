@@ -1,0 +1,431 @@
+{
+ "split": "all",
+ "pages": 20,
+ "summary": {
+  "all": {
+   "entities": 219,
+   "exact": 0.6621,
+   "exact_or_fuzzy": 0.9543,
+   "iou_mean_found": 0.4566,
+   "iou_ge_05": 0.5845,
+   "multi_line": 0,
+   "ceiling_score": 0.4477
+  },
+  "pdf_image": {
+   "entities": 115,
+   "exact": 0.5391,
+   "exact_or_fuzzy": 0.9391,
+   "iou_mean_found": 0.4144,
+   "iou_ge_05": 0.4696,
+   "multi_line": 0,
+   "ceiling_score": 0.3514
+  },
+  "photo": {
+   "entities": 35,
+   "exact": 0.7429,
+   "exact_or_fuzzy": 0.9714,
+   "iou_mean_found": 0.6021,
+   "iou_ge_05": 0.7714,
+   "multi_line": 0,
+   "ceiling_score": 0.4926
+  },
+  "scan": {
+   "entities": 25,
+   "exact": 0.8,
+   "exact_or_fuzzy": 0.92,
+   "iou_mean_found": 0.416,
+   "iou_ge_05": 0.6,
+   "multi_line": 0,
+   "ceiling_score": 0.4132
+  },
+  "screenshot": {
+   "entities": 44,
+   "exact": 0.8409,
+   "exact_or_fuzzy": 1.0,
+   "iou_mean_found": 0.4691,
+   "iou_ge_05": 0.7273,
+   "multi_line": 0,
+   "ceiling_score": 0.4351
+  }
+ },
+ "per_class_ceiling": {
+  "ОРГАНИЗАЦИЯ": 0.321,
+  "ОТРАСЛЬ": 0.6314,
+  "ИНН_ЮЛ": 0.6289,
+  "ОГРН": 0.6429,
+  "БАНК": 0.6797,
+  "БИК": 0.6255,
+  "КОРР_СЧЕТ": 0.6442,
+  "РАСЧЕТНЫЙ_СЧЕТ": 0.5769,
+  "IBAN": 0.6642,
+  "SWIFT": 0.6781,
+  "ФАМИЛИЯ": 0.5025,
+  "ИМЯ": 0.4321,
+  "ОТЧЕСТВО": 0.531,
+  "ДОЛЖНОСТЬ": 0.6371,
+  "ТЕЛЕФОН": 0.364,
+  "ГОСНОМЕР": 0.0,
+  "VIN": 0.0,
+  "ПТС": 0.0,
+  "ОСАГО": 0.0,
+  "ПАСПОРТ_СЕРИЯ": 0.331,
+  "ПАСПОРТ_НОМЕР": 0.3472,
+  "ДАТА_РОЖДЕНИЯ": 0.5603,
+  "СТРАНА": 0.0,
+  "МЕСТОПОЛОЖЕНИЕ": 0.6035,
+  "ПАСПОРТ_КЕМ_ВЫДАН": 0.6004,
+  "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 0.0,
+  "ГОРОД": 0.5279,
+  "УЛИЦА": 0.3702,
+  "ИНДЕКС": 0.5086,
+  "ДОМ_КВАРТИРА": 0.4041,
+  "СНИЛС": 0.6021,
+  "МЕСТО_РОЖДЕНИЯ": 0.5602,
+  "ИНН_ФЛ": 0.4943,
+  "EMAIL": 0.5483,
+  "ЛОГИН": 0.6539,
+  "ПАРОЛЬ": 0.6698,
+  "КАРТА_PAN": 0.1741,
+  "СЧЕТ": 0.4968
+ },
+ "routes": {
+  "pdf_image:ocr": 8,
+  "photo:ocr": 4,
+  "scan:ocr": 4,
+  "screenshot:ocr": 4
+ },
+ "skipped": [],
+ "n_skipped": 0,
+ "misses": [
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "img_scan_0003",
+   "kind": "scan",
+   "type": "ГОСНОМЕР",
+   "text": "Н379МО 23",
+   "split": "test"
+  },
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "img_scan_0003",
+   "kind": "scan",
+   "type": "VIN",
+   "text": "FWPSG3U3XM36UUAXX",
+   "split": "test"
+  },
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "img_photo_0001",
+   "kind": "photo",
+   "type": "УЛИЦА",
+   "text": "б-р Победы",
+   "split": "test"
+  },
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "pdf_image_0001_p01",
+   "kind": "pdf_image",
+   "type": "УЛИЦА",
+   "text": "б-р Победы",
+   "split": "val"
+  },
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "pdf_image_0001_p01",
+   "kind": "pdf_image",
+   "type": "УЛИЦА",
+   "text": "б-р Победы",
+   "split": "val"
+  },
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "pdf_image_0001_p01",
+   "kind": "pdf_image",
+   "type": "УЛИЦА",
+   "text": "б-р Победы",
+   "split": "val"
+  },
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "pdf_image_0002_p01",
+   "kind": "pdf_image",
+   "type": "ДОМ_КВАРТИРА",
+   "text": "д. 90, кв. 168",
+   "split": "train"
+  },
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "pdf_image_0003_p02",
+   "kind": "pdf_image",
+   "type": "ГОРОД",
+   "text": "г. Тверь",
+   "split": "test"
+  },
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "pdf_image_0003_p02",
+   "kind": "pdf_image",
+   "type": "УЛИЦА",
+   "text": "наб. Свободы",
+   "split": "test"
+  },
+  {
+   "how": "miss",
+   "iou": 0.0,
+   "lines": 0,
+   "doc_id": "pdf_image_0004_p01",
+   "kind": "pdf_image",
+   "type": "КАРТА_PAN",
+   "text": "4276-4305-1346-2422",
+   "split": "train"
+  }
+ ],
+ "pages_info": [
+  {
+   "doc_id": "img_scan_0001",
+   "kind": "scan",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 144.2,
+    "total": 45211.5,
+    "wall": 45212
+   },
+   "file_ms": 0.6
+  },
+  {
+   "doc_id": "img_scan_0002",
+   "kind": "scan",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 129.1,
+    "total": 38875.4,
+    "wall": 38876
+   },
+   "file_ms": 0.4
+  },
+  {
+   "doc_id": "img_scan_0003",
+   "kind": "scan",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 118.1,
+    "total": 38811.6,
+    "wall": 38812
+   },
+   "file_ms": 0.4
+  },
+  {
+   "doc_id": "img_scan_0004",
+   "kind": "scan",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 137.0,
+    "total": 38937.9,
+    "wall": 38939
+   },
+   "file_ms": 0.4
+  },
+  {
+   "doc_id": "img_photo_0001",
+   "kind": "photo",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 553.4,
+    "total": 43790.0,
+    "wall": 43791
+   },
+   "file_ms": 0.4
+  },
+  {
+   "doc_id": "img_photo_0002",
+   "kind": "photo",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 578.6,
+    "total": 44075.3,
+    "wall": 44076
+   },
+   "file_ms": 0.3
+  },
+  {
+   "doc_id": "img_photo_0003",
+   "kind": "photo",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 575.2,
+    "total": 45389.4,
+    "wall": 45390
+   },
+   "file_ms": 0.2
+  },
+  {
+   "doc_id": "img_photo_0004",
+   "kind": "photo",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 595.1,
+    "total": 47324.0,
+    "wall": 47325
+   },
+   "file_ms": 0.7
+  },
+  {
+   "doc_id": "img_screenshot_0001",
+   "kind": "screenshot",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 79.4,
+    "total": 37867.6,
+    "wall": 37868
+   },
+   "file_ms": 2.7
+  },
+  {
+   "doc_id": "img_screenshot_0002",
+   "kind": "screenshot",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 53.5,
+    "total": 34830.6,
+    "wall": 34831
+   },
+   "file_ms": 1.3
+  },
+  {
+   "doc_id": "img_screenshot_0003",
+   "kind": "screenshot",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 153.7,
+    "total": 36979.7,
+    "wall": 36980
+   },
+   "file_ms": 0.5
+  },
+  {
+   "doc_id": "img_screenshot_0004",
+   "kind": "screenshot",
+   "route": "ocr",
+   "timing_ms": {
+    "deskew": 151.2,
+    "total": 36552.6,
+    "wall": 36553
+   },
+   "file_ms": 0.5
+  },
+  {
+   "doc_id": "pdf_image_0001_p01",
+   "kind": "pdf_image",
+   "route": "ocr",
+   "timing_ms": {
+    "render": 172.2,
+    "ocr": 43699.6,
+    "total": 43871.8,
+    "wall": 72501
+   },
+   "file_ms": 1.0
+  },
+  {
+   "doc_id": "pdf_image_0001_p02",
+   "kind": "pdf_image",
+   "route": "ocr",
+   "timing_ms": {
+    "render": 256.0,
+    "ocr": 28369.7,
+    "total": 28625.7,
+    "wall": 72501
+   },
+   "file_ms": 1.0
+  },
+  {
+   "doc_id": "pdf_image_0002_p01",
+   "kind": "pdf_image",
+   "route": "ocr",
+   "timing_ms": {
+    "render": 152.0,
+    "ocr": 42766.2,
+    "total": 42918.3,
+    "wall": 71111
+   },
+   "file_ms": 1.2
+  },
+  {
+   "doc_id": "pdf_image_0002_p02",
+   "kind": "pdf_image",
+   "route": "ocr",
+   "timing_ms": {
+    "render": 242.3,
+    "ocr": 27946.8,
+    "total": 28189.1,
+    "wall": 71111
+   },
+   "file_ms": 1.2
+  },
+  {
+   "doc_id": "pdf_image_0003_p01",
+   "kind": "pdf_image",
+   "route": "ocr",
+   "timing_ms": {
+    "render": 182.8,
+    "ocr": 44512.9,
+    "total": 44695.7,
+    "wall": 74913
+   },
+   "file_ms": 1.0
+  },
+  {
+   "doc_id": "pdf_image_0003_p02",
+   "kind": "pdf_image",
+   "route": "ocr",
+   "timing_ms": {
+    "render": 275.4,
+    "ocr": 29926.7,
+    "total": 30202.1,
+    "wall": 74913
+   },
+   "file_ms": 1.0
+  },
+  {
+   "doc_id": "pdf_image_0004_p01",
+   "kind": "pdf_image",
+   "route": "ocr",
+   "timing_ms": {
+    "render": 165.9,
+    "ocr": 43382.8,
+    "total": 43548.7,
+    "wall": 70920
+   },
+   "file_ms": 0.8
+  },
+  {
+   "doc_id": "pdf_image_0004_p02",
+   "kind": "pdf_image",
+   "route": "ocr",
+   "timing_ms": {
+    "render": 237.1,
+    "ocr": 27125.3,
+    "total": 27362.4,
+    "wall": 70920
+   },
+   "file_ms": 0.8
+  }
+ ]
+}

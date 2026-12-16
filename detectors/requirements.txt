@@ -1,0 +1,8 @@
+# GLiNER2 для каскада детекторов (detectors/gliner.py). Лицензии: gliner2 Apache-2.0, torch BSD-3-Clause,
+# базовая модель metrika-labs/ru-pii-ner-gliner2.5 Apache-2.0 (скачивается при первом запуске, 1,15 ГБ).
+# Без видеокарты сначала поставьте torch для CPU:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
+gliner2==2.2.0
+peft==0.22.0
+sentencepiece

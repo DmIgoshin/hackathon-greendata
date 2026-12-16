@@ -1,0 +1,804 @@
+{
+ "gliner_thresholds": {
+  "ФАМИЛИЯ": 0.8,
+  "ИМЯ": 0.15,
+  "ОТЧЕСТВО": 0.95,
+  "ДАТА_РОЖДЕНИЯ": 0.7,
+  "МЕСТО_РОЖДЕНИЯ": 0.85,
+  "СНИЛС": 0.05,
+  "ИНН_ФЛ": 0.05,
+  "ГОРОД": 0.05,
+  "УЛИЦА": 0.15,
+  "ДОМ_КВАРТИРА": 0.4,
+  "ИНДЕКС": 0.05,
+  "СТРАНА": 0.05,
+  "МЕСТОПОЛОЖЕНИЕ": 0.05,
+  "ЛОГИН": 0.95,
+  "ПАРОЛЬ": 0.05,
+  "ТОКЕН": 0.2,
+  "СЧЕТ": 0.05,
+  "КАРТА_PAN": 0.05,
+  "КАРТА_CVV": 0.1,
+  "КАРТА_PIN": 0.05,
+  "КАРТА_СРОК": 0.05,
+  "БИК": 0.05,
+  "БАНК": 0.05,
+  "РАСЧЕТНЫЙ_СЧЕТ": 0.05,
+  "КОРР_СЧЕТ": 0.05,
+  "IBAN": 0.05,
+  "SWIFT": 0.05,
+  "ЭСП": 0.05,
+  "ПАСПОРТ_СЕРИЯ": 0.05,
+  "ПАСПОРТ_НОМЕР": 0.05,
+  "ПАСПОРТ_КЕМ_ВЫДАН": 0.05,
+  "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 0.05,
+  "ВУ_СЕРИЯ": 0.05,
+  "ВУ_НОМЕР": 0.05,
+  "VIN": 0.05,
+  "ПТС": 0.05,
+  "ГОСНОМЕР": 0.05,
+  "ОСАГО": 0.1,
+  "ОРГАНИЗАЦИЯ": 0.05,
+  "ОТРАСЛЬ": 0.05,
+  "ИНН_ЮЛ": 0.05,
+  "ОГРН": 0.05,
+  "ДОЛЖНОСТЬ": 0.05,
+  "ЗАРПЛАТА": 0.05,
+  "EMAIL": 0.05,
+  "ТЕЛЕФОН": 0.05,
+  "IP": 0.05,
+  "MAC": 0.05,
+  "URL": 0.05,
+  "COOKIE": 0.05,
+  "ГЕОЛОКАЦИЯ": 0.05
+ },
+ "sources": {
+  "dmitry": {
+   "val": {
+    "any": {
+     "macro_score": 0.5803,
+     "macro_f1": 0.5831,
+     "classes_nonzero": 33
+    },
+    "iou50": {
+     "macro_score": 0.5794,
+     "macro_f1": 0.5801,
+     "classes_nonzero": 33
+    }
+   },
+   "test": {
+    "any": {
+     "macro_score": 0.5958,
+     "macro_f1": 0.5969,
+     "classes_nonzero": 35
+    },
+    "iou50": {
+     "macro_score": 0.5954,
+     "macro_f1": 0.5958,
+     "classes_nonzero": 35
+    }
+   }
+  },
+  "level1": {
+   "val": {
+    "any": {
+     "macro_score": 0.4154,
+     "macro_f1": 0.418,
+     "classes_nonzero": 29
+    },
+    "iou50": {
+     "macro_score": 0.4152,
+     "macro_f1": 0.4177,
+     "classes_nonzero": 29
+    }
+   },
+   "test": {
+    "any": {
+     "macro_score": 0.4044,
+     "macro_f1": 0.4083,
+     "classes_nonzero": 27
+    },
+    "iou50": {
+     "macro_score": 0.4038,
+     "macro_f1": 0.4066,
+     "classes_nonzero": 27
+    }
+   }
+  },
+  "gliner@0.5": {
+   "val": {
+    "any": {
+     "macro_score": 0.6023,
+     "macro_f1": 0.6055,
+     "classes_nonzero": 42
+    },
+    "iou50": {
+     "macro_score": 0.6018,
+     "macro_f1": 0.6037,
+     "classes_nonzero": 42
+    }
+   },
+   "test": {
+    "any": {
+     "macro_score": 0.568,
+     "macro_f1": 0.5695,
+     "classes_nonzero": 42
+    },
+    "iou50": {
+     "macro_score": 0.5679,
+     "macro_f1": 0.5693,
+     "classes_nonzero": 42
+    }
+   }
+  },
+  "gliner@val_thr": {
+   "val": {
+    "any": {
+     "macro_score": 0.6037,
+     "macro_f1": 0.6069,
+     "classes_nonzero": 42
+    },
+    "iou50": {
+     "macro_score": 0.6032,
+     "macro_f1": 0.6051,
+     "classes_nonzero": 42
+    }
+   },
+   "test": {
+    "any": {
+     "macro_score": 0.5673,
+     "macro_f1": 0.569,
+     "classes_nonzero": 42
+    },
+    "iou50": {
+     "macro_score": 0.5672,
+     "macro_f1": 0.5688,
+     "classes_nonzero": 42
+    }
+   }
+  },
+  "cascade:dmitry+gliner": {
+   "val": {
+    "any": {
+     "macro_score": 0.7992,
+     "macro_f1": 0.8047,
+     "classes_nonzero": 46
+    },
+    "iou50": {
+     "macro_score": 0.798,
+     "macro_f1": 0.8003,
+     "classes_nonzero": 46
+    }
+   },
+   "test": {
+    "any": {
+     "macro_score": 0.8064,
+     "macro_f1": 0.8082,
+     "classes_nonzero": 49
+    },
+    "iou50": {
+     "macro_score": 0.806,
+     "macro_f1": 0.8071,
+     "classes_nonzero": 49
+    }
+   }
+  },
+  "cascade:dmitry+level1+gliner": {
+   "val": {
+    "any": {
+     "macro_score": 0.8519,
+     "macro_f1": 0.8588,
+     "classes_nonzero": 49
+    },
+    "iou50": {
+     "macro_score": 0.8506,
+     "macro_f1": 0.8542,
+     "classes_nonzero": 49
+    }
+   },
+   "test": {
+    "any": {
+     "macro_score": 0.8399,
+     "macro_f1": 0.8445,
+     "classes_nonzero": 51
+    },
+    "iou50": {
+     "macro_score": 0.8392,
+     "macro_f1": 0.8425,
+     "classes_nonzero": 51
+    }
+   }
+  },
+  "combo_by_class": {
+   "val": {
+    "any": {
+     "macro_score": 0.865,
+     "macro_f1": 0.8701,
+     "classes_nonzero": 49
+    },
+    "iou50": {
+     "macro_score": 0.8644,
+     "macro_f1": 0.8681,
+     "classes_nonzero": 49
+    }
+   },
+   "test": {
+    "any": {
+     "macro_score": 0.8288,
+     "macro_f1": 0.8333,
+     "classes_nonzero": 50
+    },
+    "iou50": {
+     "macro_score": 0.8283,
+     "macro_f1": 0.8318,
+     "classes_nonzero": 50
+    }
+   }
+  }
+ },
+ "choice": {
+  "ФАМИЛИЯ": "dmitry+gliner",
+  "ИМЯ": "level1",
+  "ОТЧЕСТВО": "level1",
+  "ДАТА_РОЖДЕНИЯ": "dmitry+gliner",
+  "МЕСТО_РОЖДЕНИЯ": "dmitry+gliner",
+  "СНИЛС": "level1",
+  "ИНН_ФЛ": "dmitry",
+  "ГОРОД": "level1+gliner",
+  "УЛИЦА": "level1+gliner",
+  "ДОМ_КВАРТИРА": "level1+gliner",
+  "ИНДЕКС": "dmitry+gliner",
+  "СТРАНА": "level1+gliner",
+  "МЕСТОПОЛОЖЕНИЕ": "level1",
+  "ЛОГИН": "dmitry",
+  "ПАРОЛЬ": "dmitry+gliner",
+  "ТОКЕН": "dmitry+gliner",
+  "СЧЕТ": "level1",
+  "КАРТА_PAN": "dmitry",
+  "КАРТА_CVV": "dmitry+gliner",
+  "КАРТА_PIN": "dmitry",
+  "КАРТА_СРОК": "level1",
+  "БИК": "dmitry",
+  "БАНК": "dmitry+gliner",
+  "РАСЧЕТНЫЙ_СЧЕТ": "level1",
+  "КОРР_СЧЕТ": "dmitry+gliner",
+  "IBAN": "dmitry",
+  "SWIFT": "dmitry",
+  "ЭСП": "dmitry",
+  "ПАСПОРТ_СЕРИЯ": "dmitry+gliner",
+  "ПАСПОРТ_НОМЕР": "dmitry+gliner",
+  "ПАСПОРТ_КЕМ_ВЫДАН": "dmitry+gliner",
+  "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": "level1",
+  "ВУ_СЕРИЯ": "dmitry",
+  "ВУ_НОМЕР": "dmitry",
+  "VIN": "dmitry",
+  "ПТС": "dmitry",
+  "ГОСНОМЕР": "dmitry",
+  "ОСАГО": "dmitry",
+  "ОРГАНИЗАЦИЯ": "dmitry",
+  "ОТРАСЛЬ": "dmitry+gliner",
+  "ИНН_ЮЛ": "dmitry",
+  "ОГРН": "dmitry",
+  "ДОЛЖНОСТЬ": "dmitry+gliner",
+  "ЗАРПЛАТА": "dmitry+gliner",
+  "EMAIL": "dmitry",
+  "ТЕЛЕФОН": "dmitry",
+  "IP": "dmitry",
+  "MAC": "dmitry",
+  "URL": "dmitry",
+  "COOKIE": "dmitry",
+  "ГЕОЛОКАЦИЯ": "dmitry"
+ },
+ "test_rows": {
+  "ФАМИЛИЯ": {
+   "support": 287,
+   "dmitry": 0.0,
+   "level1": 0.6415,
+   "gliner@0.5": 0.639,
+   "gliner@val_thr": 0.639,
+   "cascade:dmitry+gliner": 0.639,
+   "cascade:dmitry+level1+gliner": 0.6141,
+   "combo_by_class": 0.639
+  },
+  "ИМЯ": {
+   "support": 273,
+   "dmitry": 0.0,
+   "level1": 0.8948,
+   "gliner@0.5": 0.6431,
+   "gliner@val_thr": 0.6384,
+   "cascade:dmitry+gliner": 0.6384,
+   "cascade:dmitry+level1+gliner": 0.796,
+   "combo_by_class": 0.8948
+  },
+  "ОТЧЕСТВО": {
+   "support": 256,
+   "dmitry": 0.0,
+   "level1": 0.92,
+   "gliner@0.5": 0.6292,
+   "gliner@val_thr": 0.6328,
+   "cascade:dmitry+gliner": 0.6328,
+   "cascade:dmitry+level1+gliner": 0.7839,
+   "combo_by_class": 0.92
+  },
+  "ДАТА_РОЖДЕНИЯ": {
+   "support": 81,
+   "dmitry": 0.8806,
+   "level1": 0.7761,
+   "gliner@0.5": 0.9859,
+   "gliner@val_thr": 0.9859,
+   "cascade:dmitry+gliner": 0.9859,
+   "cascade:dmitry+level1+gliner": 0.8466,
+   "combo_by_class": 0.9859
+  },
+  "МЕСТО_РОЖДЕНИЯ": {
+   "support": 33,
+   "dmitry": 0.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.7363,
+   "gliner@val_thr": 0.7385,
+   "cascade:dmitry+gliner": 0.7385,
+   "cascade:dmitry+level1+gliner": 0.7385,
+   "combo_by_class": 0.7385
+  },
+  "СНИЛС": {
+   "support": 18,
+   "dmitry": 0.9474,
+   "level1": 1.0,
+   "gliner@0.5": 0.6154,
+   "gliner@val_thr": 0.6154,
+   "cascade:dmitry+gliner": 0.9474,
+   "cascade:dmitry+level1+gliner": 0.9474,
+   "combo_by_class": 1.0
+  },
+  "ИНН_ФЛ": {
+   "support": 26,
+   "dmitry": 0.96,
+   "level1": 0.8696,
+   "gliner@0.5": 0.0,
+   "gliner@val_thr": 0.0,
+   "cascade:dmitry+gliner": 0.9057,
+   "cascade:dmitry+level1+gliner": 0.9259,
+   "combo_by_class": 0.96
+  },
+  "ГОРОД": {
+   "support": 81,
+   "dmitry": 0.0,
+   "level1": 0.5965,
+   "gliner@0.5": 0.6741,
+   "gliner@val_thr": 0.6741,
+   "cascade:dmitry+gliner": 0.6741,
+   "cascade:dmitry+level1+gliner": 0.679,
+   "combo_by_class": 0.679
+  },
+  "УЛИЦА": {
+   "support": 83,
+   "dmitry": 0.0,
+   "level1": 0.7633,
+   "gliner@0.5": 0.9242,
+   "gliner@val_thr": 0.9242,
+   "cascade:dmitry+gliner": 0.9242,
+   "cascade:dmitry+level1+gliner": 0.9092,
+   "combo_by_class": 0.9092
+  },
+  "ДОМ_КВАРТИРА": {
+   "support": 81,
+   "dmitry": 0.8483,
+   "level1": 0.8187,
+   "gliner@0.5": 0.8613,
+   "gliner@val_thr": 0.8613,
+   "cascade:dmitry+gliner": 0.8483,
+   "cascade:dmitry+level1+gliner": 0.8483,
+   "combo_by_class": 0.8707
+  },
+  "ИНДЕКС": {
+   "support": 34,
+   "dmitry": 0.3,
+   "level1": 0.6122,
+   "gliner@0.5": 0.6923,
+   "gliner@val_thr": 0.717,
+   "cascade:dmitry+gliner": 0.7857,
+   "cascade:dmitry+level1+gliner": 0.8852,
+   "combo_by_class": 0.7857
+  },
+  "СТРАНА": {
+   "support": 42,
+   "dmitry": 0.0,
+   "level1": 0.1739,
+   "gliner@0.5": 0.3846,
+   "gliner@val_thr": 0.3846,
+   "cascade:dmitry+gliner": 0.3846,
+   "cascade:dmitry+level1+gliner": 0.4444,
+   "combo_by_class": 0.4444
+  },
+  "МЕСТОПОЛОЖЕНИЕ": {
+   "support": 15,
+   "dmitry": 0.0,
+   "level1": 0.2888,
+   "gliner@0.5": 0.0,
+   "gliner@val_thr": 0.0,
+   "cascade:dmitry+gliner": 0.0,
+   "cascade:dmitry+level1+gliner": 0.2888,
+   "combo_by_class": 0.2888
+  },
+  "ЛОГИН": {
+   "support": 23,
+   "dmitry": 0.9333,
+   "level1": 0.0,
+   "gliner@0.5": 0.2353,
+   "gliner@val_thr": 0.2581,
+   "cascade:dmitry+gliner": 0.902,
+   "cascade:dmitry+level1+gliner": 0.902,
+   "combo_by_class": 0.9333
+  },
+  "ПАРОЛЬ": {
+   "support": 10,
+   "dmitry": 0.0,
+   "level1": 0.0,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 0.8696,
+   "cascade:dmitry+gliner": 0.8696,
+   "cascade:dmitry+level1+gliner": 0.5882,
+   "combo_by_class": 0.8696
+  },
+  "ТОКЕН": {
+   "support": 25,
+   "dmitry": 0.9583,
+   "level1": 0.6316,
+   "gliner@0.5": 0.9804,
+   "gliner@val_thr": 0.9804,
+   "cascade:dmitry+gliner": 0.9804,
+   "cascade:dmitry+level1+gliner": 0.9615,
+   "combo_by_class": 0.9804
+  },
+  "СЧЕТ": {
+   "support": 5,
+   "dmitry": 0.0,
+   "level1": 1.0,
+   "gliner@0.5": 0.0,
+   "gliner@val_thr": 0.0,
+   "cascade:dmitry+gliner": 0.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "КАРТА_PAN": {
+   "support": 45,
+   "dmitry": 0.9474,
+   "level1": 0.9024,
+   "gliner@0.5": 0.0435,
+   "gliner@val_thr": 0.0435,
+   "cascade:dmitry+gliner": 0.9474,
+   "cascade:dmitry+level1+gliner": 0.9474,
+   "combo_by_class": 0.9474
+  },
+  "КАРТА_CVV": {
+   "support": 26,
+   "dmitry": 0.5263,
+   "level1": 0.35,
+   "gliner@0.5": 0.1429,
+   "gliner@val_thr": 0.1429,
+   "cascade:dmitry+gliner": 0.5263,
+   "cascade:dmitry+level1+gliner": 0.4651,
+   "combo_by_class": 0.5263
+  },
+  "КАРТА_PIN": {
+   "support": 14,
+   "dmitry": 0.6,
+   "level1": 0.0,
+   "gliner@0.5": 0.5263,
+   "gliner@val_thr": 0.5263,
+   "cascade:dmitry+gliner": 0.6,
+   "cascade:dmitry+level1+gliner": 0.6,
+   "combo_by_class": 0.6
+  },
+  "КАРТА_СРОК": {
+   "support": 5,
+   "dmitry": 1.0,
+   "level1": 0.5882,
+   "gliner@0.5": 0.0,
+   "gliner@val_thr": 0.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 0.5882,
+   "combo_by_class": 0.5882
+  },
+  "БИК": {
+   "support": 34,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 1.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "БАНК": {
+   "support": 34,
+   "dmitry": 0.0,
+   "level1": 0.0,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 1.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "РАСЧЕТНЫЙ_СЧЕТ": {
+   "support": 35,
+   "dmitry": 0.9552,
+   "level1": 1.0,
+   "gliner@0.5": 0.9552,
+   "gliner@val_thr": 0.9552,
+   "cascade:dmitry+gliner": 0.9552,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "КОРР_СЧЕТ": {
+   "support": 22,
+   "dmitry": 0.9,
+   "level1": 0.9,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 1.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "IBAN": {
+   "support": 10,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 1.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "SWIFT": {
+   "support": 10,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 1.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "ЭСП": {
+   "support": 5,
+   "dmitry": 0.0,
+   "level1": 0.0,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 1.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 0.0
+  },
+  "ПАСПОРТ_СЕРИЯ": {
+   "support": 88,
+   "dmitry": 0.4715,
+   "level1": 0.4733,
+   "gliner@0.5": 0.3396,
+   "gliner@val_thr": 0.3396,
+   "cascade:dmitry+gliner": 0.5197,
+   "cascade:dmitry+level1+gliner": 0.7179,
+   "combo_by_class": 0.5197
+  },
+  "ПАСПОРТ_НОМЕР": {
+   "support": 88,
+   "dmitry": 0.4715,
+   "level1": 0.4733,
+   "gliner@0.5": 0.3238,
+   "gliner@val_thr": 0.3238,
+   "cascade:dmitry+gliner": 0.5312,
+   "cascade:dmitry+level1+gliner": 0.7179,
+   "combo_by_class": 0.5312
+  },
+  "ПАСПОРТ_КЕМ_ВЫДАН": {
+   "support": 29,
+   "dmitry": 0.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.4324,
+   "gliner@val_thr": 0.4737,
+   "cascade:dmitry+gliner": 0.4737,
+   "cascade:dmitry+level1+gliner": 0.4737,
+   "combo_by_class": 0.4737
+  },
+  "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": {
+   "support": 27,
+   "dmitry": 0.4571,
+   "level1": 1.0,
+   "gliner@0.5": 0.2581,
+   "gliner@val_thr": 0.2581,
+   "cascade:dmitry+gliner": 0.5405,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "ВУ_СЕРИЯ": {
+   "support": 6,
+   "dmitry": 0.75,
+   "level1": 0.0,
+   "gliner@0.5": 0.0,
+   "gliner@val_thr": 0.0,
+   "cascade:dmitry+gliner": 0.75,
+   "cascade:dmitry+level1+gliner": 0.75,
+   "combo_by_class": 0.75
+  },
+  "ВУ_НОМЕР": {
+   "support": 6,
+   "dmitry": 0.75,
+   "level1": 0.0,
+   "gliner@0.5": 0.0,
+   "gliner@val_thr": 0.0,
+   "cascade:dmitry+gliner": 0.75,
+   "cascade:dmitry+level1+gliner": 0.75,
+   "combo_by_class": 0.75
+  },
+  "VIN": {
+   "support": 10,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 1.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "ПТС": {
+   "support": 10,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 1.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "ГОСНОМЕР": {
+   "support": 10,
+   "dmitry": 0.9524,
+   "level1": 0.0,
+   "gliner@0.5": 1.0,
+   "gliner@val_thr": 1.0,
+   "cascade:dmitry+gliner": 0.9524,
+   "cascade:dmitry+level1+gliner": 0.9524,
+   "combo_by_class": 0.9524
+  },
+  "ОСАГО": {
+   "support": 10,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.0,
+   "gliner@val_thr": 0.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "ОРГАНИЗАЦИЯ": {
+   "support": 95,
+   "dmitry": 0.8095,
+   "level1": 0.0,
+   "gliner@0.5": 0.1905,
+   "gliner@val_thr": 0.1905,
+   "cascade:dmitry+gliner": 0.8095,
+   "cascade:dmitry+level1+gliner": 0.8095,
+   "combo_by_class": 0.8095
+  },
+  "ОТРАСЛЬ": {
+   "support": 20,
+   "dmitry": 0.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.9358,
+   "gliner@val_thr": 0.9358,
+   "cascade:dmitry+gliner": 0.9358,
+   "cascade:dmitry+level1+gliner": 0.9358,
+   "combo_by_class": 0.9358
+  },
+  "ИНН_ЮЛ": {
+   "support": 36,
+   "dmitry": 0.9474,
+   "level1": 0.9231,
+   "gliner@0.5": 0.0,
+   "gliner@val_thr": 0.0,
+   "cascade:dmitry+gliner": 0.9474,
+   "cascade:dmitry+level1+gliner": 0.9231,
+   "combo_by_class": 0.9474
+  },
+  "ОГРН": {
+   "support": 36,
+   "dmitry": 1.0,
+   "level1": 1.0,
+   "gliner@0.5": 0.9254,
+   "gliner@val_thr": 0.9254,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "ДОЛЖНОСТЬ": {
+   "support": 56,
+   "dmitry": 0.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.8571,
+   "gliner@val_thr": 0.8571,
+   "cascade:dmitry+gliner": 0.8571,
+   "cascade:dmitry+level1+gliner": 0.8571,
+   "combo_by_class": 0.8571
+  },
+  "ЗАРПЛАТА": {
+   "support": 10,
+   "dmitry": 0.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.1538,
+   "gliner@val_thr": 0.1538,
+   "cascade:dmitry+gliner": 0.1538,
+   "cascade:dmitry+level1+gliner": 0.1538,
+   "combo_by_class": 0.1538
+  },
+  "EMAIL": {
+   "support": 68,
+   "dmitry": 1.0,
+   "level1": 1.0,
+   "gliner@0.5": 0.9774,
+   "gliner@val_thr": 0.9851,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "ТЕЛЕФОН": {
+   "support": 126,
+   "dmitry": 1.0,
+   "level1": 0.996,
+   "gliner@0.5": 0.2973,
+   "gliner@val_thr": 0.2973,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "IP": {
+   "support": 45,
+   "dmitry": 1.0,
+   "level1": 1.0,
+   "gliner@0.5": 0.4211,
+   "gliner@val_thr": 0.4211,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "MAC": {
+   "support": 25,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.75,
+   "gliner@val_thr": 0.75,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "URL": {
+   "support": 25,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.7805,
+   "gliner@val_thr": 0.7805,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "COOKIE": {
+   "support": 25,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.6486,
+   "gliner@val_thr": 0.6458,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  },
+  "ГЕОЛОКАЦИЯ": {
+   "support": 15,
+   "dmitry": 1.0,
+   "level1": 0.0,
+   "gliner@0.5": 0.0,
+   "gliner@val_thr": 0.0,
+   "cascade:dmitry+gliner": 1.0,
+   "cascade:dmitry+level1+gliner": 1.0,
+   "combo_by_class": 1.0
+  }
+ }
+}

@@ -1,0 +1,5 @@
+# Всё для пайплайна и тестов. torch для CPU ставьте заранее (см. detectors/requirements.txt).
+-r layer1/requirements.txt
+-r pii_rules/requirements.txt
+-r detectors/requirements.txt
+pytest>=8
