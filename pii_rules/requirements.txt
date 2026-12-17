@@ -1,0 +1,6 @@
+# Правила уровня 1. Лицензии: natasha, slovnet, navec, razdel, yargy, pymorphy2/3 - MIT.
+# Словари pymorphy собраны из OpenCorpora (данные под CC BY-SA 3.0).
+natasha==1.6.0
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+numpy==2.0.2

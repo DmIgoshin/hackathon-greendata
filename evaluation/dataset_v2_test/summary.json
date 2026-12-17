@@ -1,0 +1,9 @@
+{
+  "texts": 600,
+  "image_files": 108,
+  "image_pages": 116,
+  "image_entity_rows": 935,
+  "text_entity_rows": 2479,
+  "excluded_text_entities": 25,
+  "excluded_image_entities": 22
+}

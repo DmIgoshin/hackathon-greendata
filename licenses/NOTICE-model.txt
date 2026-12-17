@@ -1,0 +1,4 @@
+Based on GLiNER2.5-multi-v1 by Fastino
+
+Russian personal data detection by Metrika Labs
+Contributor: vladlinv

@@ -1,2 +1,55 @@
+# Системные файлы
 .DS_Store
-*.zip
+Thumbs.db
+Desktop.ini
+
+# Локальные окружения и секреты
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python-кеши и артефакты проверок
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Сборочные артефакты Python
+build/
+dist/
+*.egg-info/
+
+# Настройки редакторов
+.idea/
+.vscode/
+
+# Временные каталоги и кеши моделей
+tmp/
+temp/
+hf_home/
+.hf_home/
+.greendata-final/
+
+# Внешний архив и распакованные данные dataset_v2
+dataset_v2.zip
+dataset_v2/*.zip
+dataset_v2/texts/
+dataset_v2/images/
+dataset_v2/pdf/
+
+# Восстановленные входы и метки для локальной оценки
+evaluation/public_demo/input/
+evaluation/public_demo/labels/
+evaluation/public_demo/labels_source/
+evaluation/dataset_v2_test/input/
+evaluation/pii_bench/input/
+evaluation/pii_bench/predictions/
+
+# Локальные файлы внешних наборов
+*.parquet

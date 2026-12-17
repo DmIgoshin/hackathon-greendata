@@ -1,0 +1,5 @@
+# Первый слой: только разрешительные лицензии.
+pypdfium2==5.15.2   # Apache-2.0 / BSD-3-Clause (PDFium)
+Pillow==12.2.0      # MIT-CMU (HPND)
+numpy==2.0.2        # BSD-3-Clause
+# Системный пакет: tesseract-ocr + tesseract-ocr-rus (Apache-2.0), см. Dockerfile.

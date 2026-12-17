@@ -1,0 +1,3 @@
+-r layer1/requirements.txt
+-r pii_rules/requirements.txt
+-r detectors/requirements.txt

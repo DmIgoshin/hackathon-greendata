@@ -1,0 +1,13 @@
+Сторонние записи dataset_v2
+
+Sanorian/ru-pii-synthetic
+
+Лицензия MIT. Автор Крайнов Александр Витальевич (Sanorian).
+
+alrosait/pii-synthetic-ru
+
+Лицензия MIT. Автор alrosait.
+
+Powpowpow23/ru-pii-ner-data
+
+Лицензия Apache-2.0. Автор Powpowpow23.

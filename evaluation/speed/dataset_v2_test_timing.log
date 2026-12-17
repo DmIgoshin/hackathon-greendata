@@ -1,0 +1,1090 @@
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/navec/pq.py:29: RuntimeWarning: divide by zero encountered in matmul
+  self.ab = np.matmul(
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/navec/pq.py:29: RuntimeWarning: overflow encountered in matmul
+  self.ab = np.matmul(
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/navec/pq.py:29: RuntimeWarning: invalid value encountered in matmul
+  self.ab = np.matmul(
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+W1217 21:41:00.841000 51965 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[transformers] You are using a model of type `extractor` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+/Users/anastasiasobchuk/.pyenv/versions/3.12.3/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+текстов обработано 50
+текстов обработано 100
+текстов обработано 150
+текстов обработано 200
+текстов обработано 250
+текстов обработано 300
+текстов обработано 350
+текстов обработано 400
+текстов обработано 450
+текстов обработано 500
+текстов обработано 550
+текстов обработано 600
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+файлов обработано 25 из 108, страниц 25
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+файлов обработано 50 из 108, страниц 50
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+файлов обработано 75 из 108, страниц 75
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+файлов обработано 100 из 108, страниц 100
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:108: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(windows, weight.T) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: divide by zero encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: overflow encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+/Users/anastasiasobchuk/Desktop/Практикум/solution/.venv/lib/python3.12/site-packages/slovnet/exec/model.py:65: RuntimeWarning: invalid value encountered in matmul
+  output = np.matmul(input, self.weight.array) + self.bias.array
+файлов обработано 108 из 108, страниц 116
+изображений и PDF 108, страниц 116
+{
+  "input": "/Users/anastasiasobchuk/Desktop/Практикум/.greendata-final/dataset_v2_test/input",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.3",
+    "cpu_count": 15,
+    "warmup_seconds": 10.04
+  },
+  "total_seconds": 1385.1,
+  "text": {
+    "count": 600,
+    "p50_ms": 1210.0,
+    "p95_ms": 6097.3,
+    "p99_ms": 9672.2,
+    "mean_ms": 1902.3,
+    "max_ms": 11989.9
+  },
+  "image_page": {
+    "count": 116,
+    "p50_ms": 1962.2,
+    "p95_ms": 2912.5,
+    "p99_ms": 3486.3,
+    "mean_ms": 2014.1,
+    "max_ms": 3684.4
+  },
+  "pages": 116,
+  "resources": {
+    "peak_main_rss_mb": 8321.9,
+    "peak_tree_rss_mb": 8321.9,
+    "cpu_user_seconds": 1278.24,
+    "cpu_system_seconds": 120.22,
+    "children_user_seconds": 37.7,
+    "children_system_seconds": 1.53
+  }
+}
