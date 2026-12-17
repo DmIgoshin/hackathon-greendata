@@ -89,8 +89,15 @@ def _ocr_image(img_path: str, ocr: OcrFn, scale: float, info: dict | None = None
 
 def extract(path: str | Path, engine: str = "tesseract", doc_id: str | None = None,
             ocr: OcrFn | None = None, ocr_images_in_pdf: bool = True,
-            deskew: bool = True) -> dict:
-    """Разобрать файл. ocr - своя функция OCR (path, scale) -> words, например кеш в замере."""
+            deskew: bool = True, box_style: str = "glyph") -> dict:
+    """Разобрать файл. ocr - своя функция OCR (path, scale) -> words, например кеш в замере.
+
+    box_style="glyph": рамки слов текстового слоя по контуру букв (так размечен датасет v2);
+    box_style="customer": по метрикам шрифта, как в эталоне заказчика. Для сканов высоту рамки
+    сущности задаёт entity_boxes(..., height="line").
+    """
+    if box_style not in ("glyph", "customer"):
+        raise ValueError(f"box_style: glyph или customer, а не {box_style!r}")
     path = Path(path)
     ocr = ocr or ENGINES[engine]
     kind = detect_type(path)
@@ -139,7 +146,7 @@ def extract(path: str | Path, engine: str = "tesseract", doc_id: str | None = No
             width, height = round(chk["width_pt"] * k), round(chk["height_pt"] * k)
             timing = {}
             if chk["route"] == "text_layer":
-                words = pdfmod.layer_words(path, i)
+                words = pdfmod.layer_words(path, i, loose=box_style == "customer")
                 timing["text_layer"] = _ms(t0)
                 route = "text_layer"
                 if ocr_images_in_pdf and chk["image_cover"] >= 0.05:

@@ -1,6 +1,6 @@
 # Детекция персональных данных в документах
 
-Сквозной пайплайн: файл → текст с координатами → каскад детекторов → сущности в формате заказчика. Всё работает локально на CPU, внешних API нет.
+Сквозной пайплайн: файл → текст с координатами → каскад детекторов → сущности в формате заказчика. Всё работает локально на CPU, внешних API нет. Решение для проверки заказчиком запускается как `python predict.py --input /data/input --output /data/output`.
 
 ```
 файл (PDF, PNG, JPEG, TXT, JSON)
@@ -13,30 +13,36 @@
 
 | Папка или файл | Что это |
 |---|---|
-| `pipeline.py` | запуск всего пайплайна на файлах |
+| `predict.py` | решение в формате заказчика: `text_input.jsonl` и `images/` → `text_pred.jsonl` и `img_pred.jsonl` |
+| `pipeline.py` | отладочный запуск на отдельных файлах, с текстом значений и временем |
+| `detectors/classes.py` | 51 класс заказчика и категория каждого (поле `category` в ответе) |
 | `layer1/` | первый слой: тип файла, проверка текстового слоя PDF, выравнивание наклона, OCR, порядок чтения по колонкам. Подробности и замер в `layer1/README.md` |
 | `detectors/regex_reference.py` | справочник регулярок команды, перенесён дословно из `greendata-regex-reference.md` |
 | `pii_rules/` | правила уровня 1: Natasha и pymorphy3 для ФИО и адресов, контрольные суммы, разбивка на классы датасета. Описание в `pii_rules/README.md` |
 | `detectors/gliner.py` | дообученный GLiNER2: адаптер из `adapter/`, пороги по классам из `gliner_thresholds.json` |
 | `detectors/cascade.py` | порядок источников и правило слияния |
 | `adapter/`, `example.py` | адаптер LoRA и пример на одном тексте (раздел ниже) |
-| `bench/` | замеры: потолок первого слоя, метрика заказчика для текстов, каскад |
-| `tests/` | pytest первого слоя на нескольких файлах датасета |
+| `bench/` | замеры: потолок первого слоя, метрика заказчика для текстов, каскад; `customer_score.py` считает Score заказчика по ответу `predict.py` |
+| `tests/` | pytest: первый слой, правила, формат ответа `predict.py` |
 
 ## Запуск
 
-Docker (Tesseract, зависимости и базовая модель GLiNER внутри образа):
+Docker (Tesseract, зависимости и базовая модель GLiNER внутри образа). Так запускает решение заказчик: без сети, на CPU, в рабочей папке лежит `predict.py`.
 
 ```bash
 docker build -t greendata-pii .
-docker run --rm -v "$PWD/data:/data" greendata-pii /data/scan.png -o /data/scan.jsonl
+docker run --rm --network none -v "$PWD/input:/data/input:ro" -v "$PWD/output:/data/output" greendata-pii
 ```
+
+В `input` лежат `text_input.jsonl` и папка `images` с PDF, PNG и JPEG. В примере заказчика папка называется `imgs`, её `predict.py` тоже находит. Отладка на своём файле: `docker run --rm -v "$PWD/data:/data" greendata-pii python pipeline.py /data/scan.png`.
 
 Без Docker нужны `tesseract-ocr` и `tesseract-ocr-rus` в системе:
 
 ```bash
 pip install torch --index-url https://download.pytorch.org/whl/cpu   # без видеокарты
 pip install -r requirements-dev.txt
+python predict.py --input example_dataset/public/input --output out/pred
+python bench/customer_score.py --labels example_dataset/public/labels --pred out/pred
 python pipeline.py data/scan.png data/doc.pdf data/text.json -o out.jsonl
 python pipeline.py data/scan.png --debug          # плюс текст значения, источник и время
 python pipeline.py data/text.txt --use regex,rules   # без GLiNER, около 10 мс на текст
@@ -45,6 +51,24 @@ python pipeline.py data/text.txt --use regex,rules   # без GLiNER, около
 Базовая модель `metrika-labs/ru-pii-ner-gliner2.5` (1,15 ГБ) скачивается с Hugging Face при первом запуске. `requirements.txt` в корне содержит точные версии окружения, в котором проверялся адаптер.
 
 ## Формат ответа
+
+### predict.py, ответ заказчику
+
+```json
+{"id": "text_0001", "entities": [{"start": 10, "end": 16, "type": "ФАМИЛИЯ", "category": "Иные", "confidence": 0.97}]}
+{"id": "scan_0001", "page": 0, "entities": [{"bbox": [506, 938, 582, 958], "type": "ФАМИЛИЯ", "category": "Иные", "confidence": 1.0}]}
+```
+
+Правила заказчика из `docs/solution_estimation.md`, которые выполняет `predict.py`:
+
+- `text_pred.jsonl`: строка на каждый текст из `text_input.jsonl`, в том же порядке;
+- `img_pred.jsonl`: строка на каждую страницу каждого файла из `images`, даже без сущностей. `id` - имя файла без расширения, `page` считается с нуля;
+- у каждой сущности есть `category` из `detectors/classes.py`. Без неё или с неверной категорией сущность считается ложной. Классов не из списка заказчика в ответе нет: такой класс тоже ложный и входит в среднее с нулём;
+- если значение занимает несколько строк, у него рамка на каждую строку;
+- высота рамки как у строки текста, а не по контуру букв (раздел «Рамки» ниже). Рамка обрезается по краю страницы;
+- ошибка на одном файле не останавливает остальные: для его страниц пишутся пустые записи.
+
+### pipeline.py, отладка
 
 Одна строка JSONL на текст или на страницу.
 
@@ -57,6 +81,7 @@ python pipeline.py data/text.txt --use regex,rules   # без GLiNER, около
 - Для TXT и JSON сущность задаётся смещениями `start` и `end` в тексте, `end` не включается. Из JSON берётся поле `text`.
 - Для изображений и страниц PDF сущность задаётся рамкой `[x1, y1, x2, y2]`. Для изображений координаты в пикселях файла, для PDF в пикселях страницы при 150 dpi, как в разметке датасета.
 - Если значение переходит на следующую строку, `--boxes line` даёт по рамке на каждую строку.
+- Рамки здесь по контуру букв (`box_style="glyph"`), как в разметке датасета v2.
 - У регулярок и правил `confidence` равна 1,0. У GLiNER это уверенность модели.
 
 ## Каскад детекторов
@@ -76,6 +101,8 @@ python pipeline.py data/text.txt --use regex,rules   # без GLiNER, около
 | Справочник → GLiNER | 0,806 |
 | Справочник → правила → GLiNER | 0,839 |
 | **То же, GLiNER не меняет класс частей ФИО, найденных раньше** | **0,846** |
+
+17.12 правила дат, частей дома и страны подняли «справочник → правила» до 0,732. Одни правила дают 0,418. Каскад с GLiNER после этих правок на test пока не перемерен.
 
 Строки посчитаны по сохранённым предсказаниям (`bench/combine.py`, `bench/results/text_combine.json`). Каскад вживую через `detectors/cascade.py` дал 0,836 без правила для ФИО (`bench/results/cascade_live_test.json`) и 0,843 с ним. Сохранённые предсказания GLiNER получены другим запуском модели, отсюда разница в 0,003. Правило для ФИО проверено и на val: +0,005.
 
@@ -100,6 +127,26 @@ python bench/eval_cascade.py --gold texts.jsonl --manifest manifest.csv --classe
 python bench/evaluate.py --help     # потолок первого слоя на изображениях и PDF
 ```
 
+## Пример заказчика
+
+В `example_dataset` заказчика 100 текстов и 2 PDF: один с текстовым слоем, другой скан. В эталоне PDF всего 33 рамки, поэтому Q_img шумный. Score = 0,7 × Q_text + 0,3 × Q_img, его считает `bench/customer_score.py` по правилам `docs/solution_estimation.md`.
+
+Справочник → правила, без GLiNER:
+
+| Версия | Q_text | Q_img | Score |
+|---|---|---|---|
+| до правок 17.12 | 0,741 | 0,226 | 0,586 |
+| после правок | 0,752 | 0,465 | 0,666 |
+
+Что дало прирост:
+- рамка на высоту строки, по рамке на строку (`box_style="customer"`, `entity_boxes(..., mode="line", height="line")`). На одних и тех же находках с GLiNER Q_img вырос с 0,345 до 0,474;
+- ДАТА_РОЖДЕНИЯ только рядом со словами о рождении. Ложных находок было 9 в текстах и 3 на изображениях, теперь их нет;
+- части дома и страна: ДОМ_КВАРТИРА в текстах 0,83 → 0,95; СТРАНА на изображениях 0 → 0,84.
+
+Полный каскад с GLiNER до правок команда прогнала 17.12 своей обёрткой: Score 0,717; Q_text 0,878; Q_img 0,343.
+
+На CPU GLiNER берёт около 4,8 ГБ памяти и тратит около 12 с на кусок текста в 1500 знаков. Длинные тексты заказчика (до 21 тыс. знаков) режутся на куски, и куски идут в модель по одному. Если GLiNER всё же падает, `predict.py` разбирает текст регулярками и правилами.
+
 ## Дообученная модель
 
 Адаптер LoRA поверх базовой модели [metrika-labs/ru-pii-ner-gliner2.5](https://huggingface.co/metrika-labs/ru-pii-ner-gliner2.5). Ищет персональные данные по 152-ФЗ в 51 классе: ФИО, документы, адреса, банковские реквизиты, контакты и идентификаторы. Веса дообучения лежат в папке `adapter`.
@@ -109,8 +156,10 @@ python bench/evaluate.py --help     # потолок первого слоя н�
 ## Тесты
 
 ```bash
-pytest -q tests     # 7 тестов без Tesseract; 8-й запускается, если tesseract установлен
+pytest -q tests     # 25 тестов без Tesseract и GLiNER; ещё один запускается, если tesseract установлен
 ```
+
+`tests/test_layer1.py` проверяет первый слой на файлах из `tests/data`, `tests/test_rules.py` даты, части дома и страну, `tests/test_predict.py` формат ответа заказчику. OCR в тестах подменяется сохранённым TSV.
 
 ## Лицензии
 
@@ -121,7 +170,7 @@ pytest -q tests     # 7 тестов без Tesseract; 8-й запускаетс
 | numpy | BSD-3-Clause |
 | Tesseract, tessdata | Apache-2.0 |
 | natasha, slovnet, navec, razdel, yargy, pymorphy3 | MIT |
-| словари pymorphy (OpenCorpora) | CC BY-SA 3.0, указать в отчёте |
+| словари pymorphy (OpenCorpora) | CC BY-SA 3.0; указать в отчёте |
 | правила секретов в `pii_rules/detect/gitleaks_rules.py` | из gitleaks, MIT |
 | gliner2, базовая модель ru-pii-ner-gliner2.5 | Apache-2.0 |
 | torch | BSD-3-Clause |

@@ -1,6 +1,8 @@
-# Сквозной пайплайн: python pipeline.py FILE [-o out.jsonl]
+# Решение в формате заказчика: python predict.py --input /data/input --output /data/output
 # Сборка: docker build -t greendata-pii .
-# Запуск: docker run --rm -v "$PWD/data:/data" greendata-pii /data/scan.png -o /data/scan.jsonl
+# Запуск как у заказчика (без сети, на CPU):
+#   docker run --rm --network none -v "$PWD/input:/data/input:ro" -v "$PWD/output:/data/output" greendata-pii
+# Отладка на своих файлах: docker run --rm -v "$PWD/data:/data" greendata-pii python pipeline.py /data/scan.png
 FROM python:3.11-slim
 RUN apt-get update \
  && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng \
@@ -16,6 +18,8 @@ RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/wh
 # базовая модель GLiNER (1,15 ГБ) попадает в образ, чтобы сервис не качал её при старте
 ARG WITH_MODEL=1
 RUN if [ "$WITH_MODEL" = "1" ]; then python -c "from huggingface_hub import snapshot_download; snapshot_download('metrika-labs/ru-pii-ner-gliner2.5')"; fi
+# сеть при запуске закрыта (--network none): модели берутся только из кеша образа
+ENV HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 COPY . .
 ENV OMP_THREAD_LIMIT=4
-ENTRYPOINT ["python", "pipeline.py"]
+CMD ["python", "predict.py", "--input", "/data/input", "--output", "/data/output"]

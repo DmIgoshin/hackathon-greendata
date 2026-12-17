@@ -84,17 +84,24 @@ def text_page(text: str) -> tuple[list[dict], list[dict]]:
     return words, lines
 
 
-def entity_boxes(page: dict, start: int, end: int, mode: str = "entity") -> list[list[int]]:
+def entity_boxes(page: dict, start: int, end: int, mode: str = "entity",
+                 height: str = "glyph") -> list[list[int]]:
     """Рамки сущности [start, end) по словам страницы.
 
     mode="entity": одна рамка на всю сущность (так размечен датасет v2);
-    mode="line": по рамке на каждую строку, которую задевает сущность.
+    mode="line": по рамке на каждую строку, которую задевает сущность (так требует заказчик).
+    height="glyph": верх и низ по рамкам слов; height="line": по рамке строки, в которой стоит
+    слово. Эталон заказчика размечен на высоту строки, у слов Tesseract рамка ниже.
     """
+    lines = {ln["line"]: ln for ln in page.get("lines", []) if ln.get("bbox")} if height == "line" else {}
     hit = []
     for w in page["words"]:
         if w["start"] >= end or w["end"] <= start or "bbox" not in w:
             continue
         x1, y1, x2, y2 = w["bbox"]
+        ln = lines.get(w.get("line"))
+        if ln:
+            y1, y2 = min(y1, ln["bbox"][1]), max(y2, ln["bbox"][3])
         n = w["end"] - w["start"]
         if n > 0 and (start > w["start"] or end < w["end"]):
             # Сущность занимает часть слова («Фамилия:Фадеев», «Устиновым.»): рамку по X

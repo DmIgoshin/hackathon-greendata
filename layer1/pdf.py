@@ -56,10 +56,12 @@ def inspect(path) -> list[dict]:
 CHAR_MAP = {"\u00ad": "-", "\u2010": "-", "\u2011": "-", "\u00a0": " ", "\u202f": " "}
 
 
-def layer_words(path, index: int, dpi: int = OUT_DPI) -> list[dict]:
+def layer_words(path, index: int, dpi: int = OUT_DPI, loose: bool = False) -> list[dict]:
     """Слова текстового слоя страницы с рамками знаков pypdfium2 в пикселях при dpi.
 
-    Рамка слова - объединение плотных рамок знаков (по контуру букв), так же размечен датасет.
+    Рамка слова - объединение плотных рамок знаков (по контуру букв), так же размечен датасет v2.
+    loose=True: рамки знаков по метрикам шрифта (высота строки), так размечен эталон заказчика.
+    Разбиение на строки и блоки в обоих случаях идёт по плотным рамкам.
     Строки берём из переносов, которые расставляет pdfium; новый блок - вертикальный разрыв
     больше высоты строки. Мягкий перенос и неразрывный дефис заменяем на '-'.
     """
@@ -74,26 +76,28 @@ def layer_words(path, index: int, dpi: int = OUT_DPI) -> list[dict]:
         if len(text) != n:  # суррогатные пары: читаем по одному знаку
             text = "".join(tp.get_text_range(i, 1)[:1] or " " for i in range(n))
         boxes = [tp.get_charbox(i, loose=False) for i in range(n)]
+        out_boxes = [tp.get_charbox(i, loose=True) for i in range(n)] if loose else boxes
         tp.close()
     finally:
         doc.close()
 
-    words, cur, cur_boxes = [], [], []
+    words, cur, cur_boxes, cur_out = [], [], [], []
     line = block = 1
     prev_line_box = None
     line_box = None
 
     def flush():
         if cur:
-            l, b, r, t = (min(x[0] for x in cur_boxes), min(x[1] for x in cur_boxes),
-                          max(x[2] for x in cur_boxes), max(x[3] for x in cur_boxes))
+            l, b, r, t = (min(x[0] for x in cur_out), min(x[1] for x in cur_out),
+                          max(x[2] for x in cur_out), max(x[3] for x in cur_out))
             words.append({"text": "".join(cur),
                           "bbox": [math.floor(l * k), math.floor((h - t) * k), math.ceil(r * k), math.ceil((h - b) * k)],
                           "block": block, "line": line, "conf": 1.0})
             cur.clear()
             cur_boxes.clear()
+            cur_out.clear()
 
-    for ch, box in zip(text, boxes):
+    for ch, box, obox in zip(text, boxes, out_boxes):
         ch = CHAR_MAP.get(ch, ch)
         if ch in "\r\n":
             flush()
@@ -115,6 +119,7 @@ def layer_words(path, index: int, dpi: int = OUT_DPI) -> list[dict]:
                         max(line_box[2], box[2]), max(line_box[3], box[3])]
         cur.append(ch)
         cur_boxes.append(box)
+        cur_out.append(obox)
     flush()
     return words
 

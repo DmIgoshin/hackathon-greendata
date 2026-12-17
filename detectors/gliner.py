@@ -1,7 +1,9 @@
 """Дообученный GLiNER2 (адаптер LoRA из папки adapter/ поверх metrika-labs/ru-pii-ner-gliner2.5, Apache-2.0).
 
 Модель загружается один раз. Длинный текст режется на куски по строкам (до CHUNK знаков),
-смещения переводятся обратно в исходный текст. Порог свой для каждого класса
+смещения переводятся обратно в исходный текст. На CPU куски идут в модель по одному: у кусков
+по 1500 знаков с 51 классом пачка из четырёх требует больше 7 ГБ памяти, по одному около 4,8 ГБ.
+На видеокарте пачкой по четыре. Размер пачки задаёт GLINER_BATCH. Порог свой для каждого класса
 (gliner_thresholds.json, подобран на val); модели передаётся минимальный из них.
 Нужны пакеты из detectors/requirements.txt; базовая модель при первом запуске скачивается с Hugging Face.
 """
@@ -14,6 +16,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 CHUNK = int(os.environ.get("GLINER_CHUNK", "1500"))
+BATCH = int(os.environ.get("GLINER_BATCH", "0"))  # 0: 4 на видеокарте, 1 на CPU
 
 LABELS = {
     "ФАМИЛИЯ": "Фамилия физического лица в любом падеже",
@@ -72,6 +75,7 @@ LABELS = {
 THRESHOLDS = json.loads((HERE / "gliner_thresholds.json").read_text(encoding="utf-8"))
 _MODEL = None
 _SCHEMA = None
+_DEVICE = "cpu"
 
 
 def _load(adapter: str | Path | None = None):
@@ -81,7 +85,7 @@ def _load(adapter: str | Path | None = None):
         from gliner2 import AutoExtractor
 
         path = Path(adapter or os.environ.get("GLINER_ADAPTER", ROOT / "adapter"))
-        _MODEL = AutoExtractor.from_pretrained(str(path)).to("cuda" if torch.cuda.is_available() else "cpu")
+        _MODEL = AutoExtractor.from_pretrained(str(path)).to(_device(torch))
         _MODEL.eval()
         _SCHEMA = _MODEL.create_schema().entities(LABELS)
     return _MODEL, _SCHEMA
@@ -104,11 +108,18 @@ def chunks(text: str, limit: int = CHUNK) -> list[tuple[int, int]]:
     return out
 
 
-def find(text: str, adapter=None, batch_size: int = 4) -> list[tuple[int, int, str, float]]:
+def _device(torch) -> str:
+    global _DEVICE
+    _DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+    return _DEVICE
+
+
+def find(text: str, adapter=None, batch_size: int = BATCH) -> list[tuple[int, int, str, float]]:
     """Сущности GLiNER: (start, end, класс, уверенность) с порогом по классу."""
     if not text.strip():
         return []
     model, schema = _load(adapter)
+    batch_size = batch_size or (4 if _DEVICE == "cuda" else 1)
     parts = [(s, e) for s, e in chunks(text) if text[s:e].strip()]
     res = model.batch_extract([text[s:e] for s, e in parts], schema, batch_size=batch_size,
                               threshold=min(THRESHOLDS.values()), include_confidence=True, include_spans=True)

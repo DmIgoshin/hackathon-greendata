@@ -82,6 +82,19 @@ def test_text_pdf_glyph_boxes():
     assert min(ious) > 0.5 and sum(ious) / len(ious) > 0.9
 
 
+def test_text_pdf_customer_boxes_cover_glyph_boxes():
+    """box_style="customer": рамки слов по метрикам шрифта, выше рамок по контуру букв."""
+    glyph = extract(DATA / "pdf_text_0001.pdf", ocr=tsv_ocr("missing.tsv"))["pages"][0]
+    loose = extract(DATA / "pdf_text_0001.pdf", ocr=tsv_ocr("missing.tsv"), box_style="customer")["pages"][0]
+    assert loose["text"] == glyph["text"]
+    check_offsets(loose)
+    pairs = [(g["bbox"], c["bbox"]) for g, c in zip(glyph["words"], loose["words"]) if "bbox" in g]
+    assert pairs and all(c[1] <= g[1] and c[3] >= g[3] for g, c in pairs)
+    assert sum(c[3] - c[1] for _, c in pairs) > sum(g[3] - g[1] for g, _ in pairs)
+    with pytest.raises(ValueError):
+        extract(DATA / "pdf_text_0001.pdf", box_style="tight")
+
+
 def test_mixed_pdf_routes_per_page():
     r = extract(DATA / "pdf_mixed_0001.pdf", ocr=tsv_ocr("pdf_mixed_0001_p2.tsv"))
     assert [p["route"] for p in r["pages"]] == ["text_layer", "ocr"]
@@ -122,6 +135,16 @@ def test_entity_boxes_partial_word_and_lines():
     s = text.index("д.")
     assert entity_boxes(page, s, len(text)) == [[0, 20, 20, 50]]
     assert entity_boxes(page, s, len(text), mode="line") == [[0, 20, 20, 30], [0, 40, 10, 50]]
+
+
+def test_entity_boxes_line_height():
+    """height="line": верх и низ рамки по строке, как в эталоне заказчика."""
+    words = [{"text": "ул.", "bbox": [0, 4, 20, 10], "block": 1, "line": 1},
+             {"text": "Лесная", "bbox": [24, 0, 70, 12], "block": 1, "line": 1}]
+    text, w, lines = assemble(words)
+    page = {"text": text, "words": w, "lines": lines}
+    assert entity_boxes(page, 0, 3) == [[0, 4, 20, 10]]
+    assert entity_boxes(page, 0, 3, mode="line", height="line") == [[0, 0, 20, 12]]
 
 
 @pytest.mark.skipif(not tesseract_available(), reason="tesseract не установлен")
